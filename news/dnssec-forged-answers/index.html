@@ -282,6 +282,18 @@ a{color:inherit;text-decoration:none}
 .toast{position:fixed;left:50%;bottom:28px;z-index:100;transform:translate(-50%,16px);max-width:min(90vw,520px);padding:11px 16px;border:1px solid var(--line-strong);border-radius:9px;background:rgba(6,10,8,.96);color:var(--ink);font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;text-align:center;opacity:0;pointer-events:none;transition:opacity .25s var(--ease),transform .25s var(--ease)}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
+
+/* publish kit network captions */
+.net-list{display:flex;flex-direction:column;gap:14px;margin:0 0 22px}
+.net{border:1px solid var(--line);border-radius:12px;background:rgba(10,17,16,.72);padding:14px 16px 12px}
+.net-head{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.net-head label{flex:0 0 auto;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+.net-count{flex:1 1 auto;text-align:right;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--ink-3)}
+.net-count.ok{color:var(--accent)}
+.net-count.over{color:var(--red)}
+.net textarea{display:block;width:100%;background:rgba(6,10,8,.7);border:1px solid var(--line-strong);border-radius:8px;color:var(--ink);font-family:var(--sans);font-size:13.5px;line-height:1.5;padding:10px 12px;resize:none;outline:none;overflow:hidden}
+.net textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(56,224,140,.10)}
+
 /* responsive additions */
 @media(max-width:900px){
   .digest-top{grid-template-columns:1fr;gap:34px}
@@ -345,7 +357,7 @@ a{color:inherit;text-decoration:none}
         </div>
         <a class="cta" href="https://kb.isc.org/docs/cve-2026-11721" target="_blank" rel="noopener">Read original <b>→</b></a>
       </div>
-      <div class="share-box share" data-share-text="DNSSEC flaw let attackers trick major DNS resolvers into vouching for fake answers — AUDITED">
+      <div class="share-box share" data-share-text="DNSSEC flaw let attackers trick major DNS resolvers into vouching for fake answers — AUDITED" data-share-x="DNSSEC flaw let attackers trick major DNS resolvers into vouching for fake answers\n\nDNSSEC — forged answers accepted https://audited.tech/news/dnssec-forged-answers/" data-share-bluesky="DNSSEC flaw let attackers trick major DNS resolvers into vouching for fake answers\n\nDNSSEC — forged answers accepted https://audited.tech/news/dnssec-forged-answers/" data-share-mastodon="DNSSEC flaw let attackers trick major DNS resolvers into vouching for fake answers\n\nDNSSEC — forged answers accepted https://audited.tech/news/dnssec-forged-answers/" data-share-telegram="DNSSEC flaw let attackers trick major DNS resolvers into vouching for fake answers\n\nDNSSEC — forged answers accepted https://audited.tech/news/dnssec-forged-answers/" data-share-facebook="DNSSEC flaw let attackers trick major DNS resolvers into vouching for fake answers\n\nDNSSEC — forged answers accepted https://audited.tech/news/dnssec-forged-answers/">
   <span class="share-label mono">Share this story</span>
   <div class="share-row">
       <a class="soc soc-x" data-net="x" href="#" target="_blank" rel="noopener" aria-label="Share on X" title="Share on X"><svg viewBox="0 0 34 22" aria-hidden="true" focusable="false"><path transform="translate(0 2.7) scale(0.56)" d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/><path transform="translate(15.2 1.6) scale(0.72)" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
@@ -453,21 +465,26 @@ a{color:inherit;text-decoration:none}
 
   /* share buttons use the address of the page they sit on */
   document.querySelectorAll('.share[data-share-text]').forEach(function(box){
-    var text=(box.getAttribute('data-share-text')||'').replace(/\\n/g,'\n');
+    var fallback=(box.getAttribute('data-share-text')||'').replace(/\\n/g,'\n');
     function pageUrl(){return location.href.split('#')[0];}
+    function textFor(net){
+      var t=box.getAttribute('data-share-'+net);
+      if(t!==null){return t;}
+      return compose(fallback,pageUrl());
+    }
     box.querySelectorAll('[data-net]').forEach(function(el){
       var net=el.getAttribute('data-net');if(!net){return;}
       if(net==='x'){
-        el.setAttribute('href','https://x.com/intent/post?text='+encodeURIComponent(compose(text,pageUrl())));
+        el.setAttribute('href','https://x.com/intent/post?text='+encodeURIComponent(textFor('x')));
         el.setAttribute('target','_blank');el.setAttribute('rel','noopener');
       } else if(net==='bluesky'){
-        el.setAttribute('href','https://bsky.app/intent/compose?text='+encodeURIComponent(compose(text,pageUrl())));
+        el.setAttribute('href','https://bsky.app/intent/compose?text='+encodeURIComponent(textFor('bluesky')));
         el.setAttribute('target','_blank');el.setAttribute('rel','noopener');
       } else if(net==='facebook'){
         el.setAttribute('href','https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(pageUrl()));
         el.setAttribute('target','_blank');el.setAttribute('rel','noopener');
       } else if(net==='telegram'){
-        el.setAttribute('href','https://t.me/share/url?url='+encodeURIComponent(pageUrl())+'&text='+encodeURIComponent(text));
+        el.setAttribute('href','https://t.me/share/url?url='+encodeURIComponent(pageUrl())+'&text='+encodeURIComponent(textFor('telegram')));
         el.setAttribute('target','_blank');el.setAttribute('rel','noopener');
       } else if(net==='copy'){
         el.addEventListener('click',function(){
@@ -476,9 +493,9 @@ a{color:inherit;text-decoration:none}
       } else if(net==='mastodon'){
         el.addEventListener('click',function(){
           if(navigator.share){
-            navigator.share({title:document.title,text:compose(text,pageUrl()),url:pageUrl()}).catch(function(){});
+            navigator.share({title:document.title,text:textFor('mastodon'),url:pageUrl()}).catch(function(){});
           } else {
-            copyText(compose(text,pageUrl())).then(function(){toast('Copied — paste it into Mastodon');});
+            copyText(textFor('mastodon')).then(function(){toast('Copied — paste it into Mastodon');});
           }
         });
       }

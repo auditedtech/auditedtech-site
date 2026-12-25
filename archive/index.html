@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Archive — AUDITED Daily</title>
-<meta name="description" content="Archive of AUDITED Daily security briefs: five stories each day with what to do and links to original sources.">
+<meta name="description" content="Archive of AUDITED Daily security briefs: the day&#x27;s security stories with what to do and links to original sources.">
 <meta name="theme-color" content="#060a08">
 <link rel="icon" href="../assets/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,11 +15,11 @@
 <meta property="og:site_name" content="AUDITED">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Archive — AUDITED Daily">
-<meta property="og:description" content="Archive of AUDITED Daily security briefs: five stories each day with what to do and links to original sources.">
+<meta property="og:description" content="Archive of AUDITED Daily security briefs: the day&#x27;s security stories with what to do and links to original sources.">
 <meta property="og:url" content="https://audited.tech/archive/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Archive — AUDITED Daily">
-<meta name="twitter:description" content="Archive of AUDITED Daily security briefs: five stories each day with what to do and links to original sources.">
+<meta name="twitter:description" content="Archive of AUDITED Daily security briefs: the day&#x27;s security stories with what to do and links to original sources.">
 <meta property="og:image" content="https://audited.tech/assets/cards/2026-12-25.png">
 <meta property="og:image:width" content="1080">
 <meta property="og:image:height" content="1350">
@@ -282,6 +282,18 @@ a{color:inherit;text-decoration:none}
 .toast{position:fixed;left:50%;bottom:28px;z-index:100;transform:translate(-50%,16px);max-width:min(90vw,520px);padding:11px 16px;border:1px solid var(--line-strong);border-radius:9px;background:rgba(6,10,8,.96);color:var(--ink);font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;text-align:center;opacity:0;pointer-events:none;transition:opacity .25s var(--ease),transform .25s var(--ease)}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
+
+/* publish kit network captions */
+.net-list{display:flex;flex-direction:column;gap:14px;margin:0 0 22px}
+.net{border:1px solid var(--line);border-radius:12px;background:rgba(10,17,16,.72);padding:14px 16px 12px}
+.net-head{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.net-head label{flex:0 0 auto;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+.net-count{flex:1 1 auto;text-align:right;font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;color:var(--ink-3)}
+.net-count.ok{color:var(--accent)}
+.net-count.over{color:var(--red)}
+.net textarea{display:block;width:100%;background:rgba(6,10,8,.7);border:1px solid var(--line-strong);border-radius:8px;color:var(--ink);font-family:var(--sans);font-size:13.5px;line-height:1.5;padding:10px 12px;resize:none;outline:none;overflow:hidden}
+.net textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(56,224,140,.10)}
+
 /* responsive additions */
 @media(max-width:900px){
   .digest-top{grid-template-columns:1fr;gap:34px}
@@ -329,7 +341,7 @@ a{color:inherit;text-decoration:none}
     <header class="page-head">
       <p class="kicker">Archive</p>
       <h1>Daily briefs</h1>
-      <p class="lede">Every AUDITED Daily issue, newest first. Each brief is five security stories with what to do and links to the original sources.</p>
+      <p class="lede">Every AUDITED Daily issue, newest first. Each brief collects the day's security stories with what to do and links to the original sources.</p>
     </header>
     <div class="archive-list">
       <article class="archive-entry">
@@ -438,21 +450,26 @@ a{color:inherit;text-decoration:none}
 
   /* share buttons use the address of the page they sit on */
   document.querySelectorAll('.share[data-share-text]').forEach(function(box){
-    var text=(box.getAttribute('data-share-text')||'').replace(/\\n/g,'\n');
+    var fallback=(box.getAttribute('data-share-text')||'').replace(/\\n/g,'\n');
     function pageUrl(){return location.href.split('#')[0];}
+    function textFor(net){
+      var t=box.getAttribute('data-share-'+net);
+      if(t!==null){return t;}
+      return compose(fallback,pageUrl());
+    }
     box.querySelectorAll('[data-net]').forEach(function(el){
       var net=el.getAttribute('data-net');if(!net){return;}
       if(net==='x'){
-        el.setAttribute('href','https://x.com/intent/post?text='+encodeURIComponent(compose(text,pageUrl())));
+        el.setAttribute('href','https://x.com/intent/post?text='+encodeURIComponent(textFor('x')));
         el.setAttribute('target','_blank');el.setAttribute('rel','noopener');
       } else if(net==='bluesky'){
-        el.setAttribute('href','https://bsky.app/intent/compose?text='+encodeURIComponent(compose(text,pageUrl())));
+        el.setAttribute('href','https://bsky.app/intent/compose?text='+encodeURIComponent(textFor('bluesky')));
         el.setAttribute('target','_blank');el.setAttribute('rel','noopener');
       } else if(net==='facebook'){
         el.setAttribute('href','https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(pageUrl()));
         el.setAttribute('target','_blank');el.setAttribute('rel','noopener');
       } else if(net==='telegram'){
-        el.setAttribute('href','https://t.me/share/url?url='+encodeURIComponent(pageUrl())+'&text='+encodeURIComponent(text));
+        el.setAttribute('href','https://t.me/share/url?url='+encodeURIComponent(pageUrl())+'&text='+encodeURIComponent(textFor('telegram')));
         el.setAttribute('target','_blank');el.setAttribute('rel','noopener');
       } else if(net==='copy'){
         el.addEventListener('click',function(){
@@ -461,9 +478,9 @@ a{color:inherit;text-decoration:none}
       } else if(net==='mastodon'){
         el.addEventListener('click',function(){
           if(navigator.share){
-            navigator.share({title:document.title,text:compose(text,pageUrl()),url:pageUrl()}).catch(function(){});
+            navigator.share({title:document.title,text:textFor('mastodon'),url:pageUrl()}).catch(function(){});
           } else {
-            copyText(compose(text,pageUrl())).then(function(){toast('Copied — paste it into Mastodon');});
+            copyText(textFor('mastodon')).then(function(){toast('Copied — paste it into Mastodon');});
           }
         });
       }
