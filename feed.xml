@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AUDITED — Daily security brief</title>
+    <link>https://audited.tech/</link>
+    <description>Five security stories in plain language — what happened, why it matters, and what to do next.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 25 Dec 2026 09:00:00 +0300</lastBuildDate>
+    <atom:link href="https://audited.tech/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AUDITED Daily — 25 Dec 2026</title>
+      <link>https://audited.tech/d/2026-12-25/</link>
+      <guid isPermaLink="true">https://audited.tech/d/2026-12-25/</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0300</pubDate>
+      <description><![CDATA[<p>Five flaws, five fixes. Plain language — what happened, why it matters, what to do next.</p><ol><li><a href="https://audited.tech/news/windows-smb-signing-unpatched/">Microsoft warns of an unpatched SMB flaw that can defeat Windows signing</a></li><li><a href="https://audited.tech/news/trellix-hx-critical-flaws-exploited/">Attackers are exploiting three critical Trellix HX flaws, one rated 10.0</a></li><li><a href="https://audited.tech/news/quantum-catdv-zero-days-admin/">Quantum CatDV zero-days let an outsider create an administrator account</a></li><li><a href="https://audited.tech/news/dnssec-forged-answers/">DNSSEC flaw let attackers trick major DNS resolvers into vouching for fake answers</a></li><li><a href="https://audited.tech/news/mongodb-ops-manager-takeover/">MongoDB Ops Manager: a look-alike username can take over the Global Owner</a></li></ol>]]></description>
+    </item>
+  </channel>
+</rss>
