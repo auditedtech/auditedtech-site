@@ -476,6 +476,7 @@ https://audited.tech/d/2026-12-25/</textarea>
 
         <div class="kit-note">
           <p><b>How to post:</b> copy the caption for the network, download (or copy) the card, attach the card, paste the caption, publish.</p>
+          <p><b>Why the card is not attached automatically:</b> the X, Bluesky and Telegram web buttons carry text only — the browser cannot upload an image to them. So the button opens the composer with the caption, and you attach the card there (Download card or Copy image on the left).</p>
           <p><b>Same card, fitted caption:</b> 4:5 card · 1080×1350 is the same everywhere. Each caption is built from the same edition and fits its network limit — Telegram gets the full brief, X and Bluesky get a shorter list.</p>
         </div>
       </div>
@@ -639,17 +640,24 @@ https://audited.tech/d/2026-12-25/</textarea>
       var full = captionFor(net);
       var u = currentUrl();
       if(!u){toast('Add a link first');return;}
+      /* web intents carry text only; the card has to be attached in the composer */
       if(net==='x'){
+        copy(full);
         window.open('https://x.com/intent/post?text='+encodeURIComponent(full),'_blank','noopener');
+        toast('Caption copied — attach the card in X');
       } else if(net==='bluesky'){
+        copy(full);
         window.open('https://bsky.app/intent/compose?text='+encodeURIComponent(full),'_blank','noopener');
+        toast('Caption copied — attach the card in Bluesky');
       } else if(net==='facebook'){
         window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(u),'_blank','noopener');
         copy(full).then(function(){toast('Caption copied — paste it into Facebook');});
       } else if(net==='linkedin'){
         copy(full).then(function(){toast('Caption copied — paste it into LinkedIn');});
       } else if(net==='telegram'){
+        copy(full);
         window.open('https://t.me/share/url?url='+encodeURIComponent(u)+'&text='+encodeURIComponent(full),'_blank','noopener');
+        toast('Caption copied — attach the card in Telegram');
       } else if(net==='mastodon'){
         copy(full).then(function(){toast('Caption copied — paste it into Mastodon');});
       }
