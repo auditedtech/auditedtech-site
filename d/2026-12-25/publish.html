@@ -346,13 +346,23 @@ a{color:inherit;text-decoration:none}
     <div class="publish-grid">
       <div>
         <figure class="pub-card">
-          <img src="../../assets/cards/2026-12-25.png" alt="AUDITED Daily card for 25 Dec 2026" width="1080" height="1350">
+          <img src="../../assets/cards/2026-12-25.png" alt="AUDITED Daily card for 25 Dec 2026: Five flaws, five fixes. Plain language — what happened, why it matters, what to do next.
+
+1. SMB signing bypass, no patch yet — Windows 11 · Windows Server · CVE-2026-126983. Windows 11 and Windows Server have a bug (CVE-2026-126983) in SMB signing — the protection that stops files shared over a network from being quietly altered. An attacker who can intercept the connection could forge it and read, change or delete anything the signed-in user can reach, without having an account on the server. There is no patch yet. What to do: Microsoft is preparing an update. Until it ships, administrators should apply the temporary workarounds in advisory ADV260003; on systems that use SMB over RDMA, enable SMB encryption. On ordinary PCs, avoid file sharing over public or untrusted Wi-Fi.
+2. Trellix HX flaws exploited, one 10.0 — Endpoint manager · 3 critical vulnerabilities. Trellix HX, an endpoint security manager, has three serious vulnerabilities that attackers are already exploiting, according to the Dutch NCSC. Two (CVE-2026-107101 and CVE-2026-107105) bypass authentication and allow files to be uploaded into the content-update folder. The third (CVE-2026-13403, rated 10.0) can let an outsider run commands on the server without logging in. What to do: Update Trellix HX as soon as possible. Until then, check whether the server’s content-update interface is reachable from the internet, and review logs for unexpected file uploads or new administrator activity.
+3. CatDV zero-days can mint admins — Quantum CatDV Server · CISA KEV. Quantum confirmed that two CatDV Server flaws were used as zero-days against a customer. CVE-2026-156441 lets anyone create an account — including an administrator — without authentication, and CVE-2026-156442 is an SQL injection open to a logged-in privileged user. CISA added both to its Known Exploited Vulnerabilities list, alongside two Six Apart Movable Type bugs (CVE-2026-125615 and CVE-2026-144980) — including command execution through its installation wizard. What to do: Update CatDV Server and Six Apart Movable Type. Check CatDV for accounts you did not create, and if either product is reachable from the internet, restrict access until the patches are applied.
+4. DNSSEC flaw accepts forged answers — BIND · Unbound · Knot · PowerDNS. BIND, Knot Resolver, PowerDNS Recursor and Unbound could return forged addresses for names that do not exist and mark them as authenticated. The attacker only needed a DNSSEC-signed domain of their own — no intercepted traffic, no stolen keys. The flaw (CVE-2026-11721 and related IDs) is in DNSSEC validation; all four projects shipped fixes on 22 July, and the research is only now public. What to do: Make sure your DNS resolvers are up to date — BIND, Knot, PowerDNS and Unbound all have fixed versions. If you run a public resolver you cannot patch right away, turn off aggressive-synthesis features as a temporary mitigation, and review clients that rely on the AD flag.
+5. MongoDB Ops Manager takeover — Console self-registration · Global Owner. CVE-2026-155101 affects the Ops Manager management console, not database users. With self-registration enabled (the default), an attacker can create a login that differs from an existing name only by letter case; a password reset then targets the wrong account, letting them set a new password — up to the Global Owner, the console’s highest role. What to do: Update Ops Manager to 8.0.29 or 9.0.3. If you cannot patch immediately, disable self-registration and look through console accounts for names that differ only by case.
+
+AUDITED.tech — what to do and the full brief." width="1080" height="1350">
         </figure>
         <div class="pub-card-actions">
           <a class="btn primary" href="../../assets/cards/2026-12-25.png" download="audited-daily-2026-12-25.png">Download card <b>↓</b></a>
           <button class="btn" id="copy-img" type="button">Copy image</button>
         </div>
         <p class="hint">PNG · 1080 × 1350 · 4:5</p>
+        <button class="btn" id="copy-alt" type="button">Copy alt text</button>
+        <p class="hint">Alt text for the card — paste it into the image description field (X, Mastodon, Bluesky, Facebook, LinkedIn all accept it).</p>
       </div>
 
       <div class="pub-main">
@@ -698,6 +708,15 @@ https://audited.tech/d/2026-12-25/</textarea>
       copy(el.value).then(function(){toast('Caption copied');});
     });
   });
+
+  var copyAlt = document.getElementById('copy-alt');
+  if(copyAlt){
+    copyAlt.addEventListener('click',function(){
+      var img=document.querySelector('.pub-card img');
+      if(!img){return;}
+      copy(img.getAttribute('alt')||'').then(function(){toast('Alt text copied');});
+    });
+  }
 
   var copyImg = document.getElementById('copy-img');
   if(copyImg){
