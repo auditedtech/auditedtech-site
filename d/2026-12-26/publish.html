@@ -346,12 +346,13 @@ a{color:inherit;text-decoration:none}
     <div class="publish-grid">
       <div>
         <figure class="pub-card">
-          <img src="../../assets/cards/2026-12-26.png" alt="AUDITED Daily card for 26 Dec 2026: Four flaws, four fixes. Plain language — what happened, why it matters, what to do next.
+          <img src="../../assets/cards/2026-12-26.png" alt="AUDITED Daily card for 26 Dec 2026: Five stories. Plain language — what happened, why it matters, what to do next.
 
 1. Dokploy patch path → command injection — Dokploy 0.28–0.30 · CVE-2026-159640. Dokploy has fixed CVE-2026-159640, a critical OS command injection and path traversal vulnerability in its patch handling. The issue is rated CVSS 4.0 9.4 and CVSS 3.1 9.9 (Critical), with vector AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H. What to do: update Dokploy to 0.31.0 or later. Review users and roles with permission to create services and patches; remove unnecessary permissions. Inspect stored patch records and deployment logs for command substitutions, `../` paths, or unexpected file changes outside application directories. If compromise is suspected, rotate credentials available to affected Dokploy projects and audit host-level changes.
 2. HAProxy OCSP request heap overflow — HAProxy 3.5.0–3.5.1 · CVE-2026-159626. HAProxy has fixed CVE-2026-159626, a heap-based buffer overflow in OCSP request handling. The issue is rated CVSS 3.1 8.2 and CVSS 4.0 8.8 (High) with vector AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H. What to do: update to HAProxy 3.5.2 or later. If the update cannot be applied immediately, disable `do-ocsp-request` on TLS frontends that accept client certificates, or restrict which client certificates can reach the affected frontend. Monitor HAProxy logs and process supervision for repeated worker crashes. After patching, verify the running binary version, because packaged builds may lag behind the upstream release.
 3. Ops Manager Backup API leaks DB credentials — Ops Manager 7.x · 8.x · CVE-2026-159612. MongoDB has disclosed CVE-2026-159612, a credential exposure flaw in Ops Manager. The CVE record says the public administrative Backup API could return stored backing-store database usernames and passwords in cleartext instead of masking them. What to do: update Ops Manager to a fixed release, review the list of users with the global read-only role, and inspect Backup API access logs for unusual or unexpected requests. Rotate the backing-store database credentials that may have been returned by the API. If the API was reachable from untrusted networks, restrict access to the Ops Manager administrative interface and treat exposed backup credentials as compromised until rotation is complete.
 4. Tails 7.19.1: kernel and boot fixes — Tails 7.19.1 · kernel 6.12.122. Tails has released 7.19.1 as an unscheduled security and bug-fix update. The release notes say it fixes several security vulnerabilities in the Linux kernel and problems starting Tails 7.19 on some computers. What to do: update to Tails 7.19.1 through the built-in upgrader or by manual upgrade. Verify that the system boots on the target hardware and that Persistent Storage remains intact. When creating new USB media, use the USB image rather than the ISO image unless the ISO workflow is specifically required.
+5. MediaTek mt_wifi WPA2/WPA3 bypass — MediaTek mt_wifi 7.6.x · no fix yet. A researcher has published a set of vulnerabilities and proof-of-concept code for MediaTek&#x27;s proprietary `mt_wifi` Wi-Fi access point driver. The disclosure was posted to oss-security without prior coordination with MediaTek and was tested over the air against a GL.iNet GL-MT6000 running firmware 4.11.4 with mt_wifi 7.6.7.1. What to do: MediaTek&#x27;s own 7.6.7.3 source contains fixes for some related issues, but the researcher says they are absent from the 7.6.x firmware images he examined, including all vendor builds checked. No CVE was assigned for the main bypasses; CVE-2025-20674 covers WPA2 frame injection and CVE-2024-20137 is related to client disconnection. The practical mitigation for supported hardware is to move to OpenWrt with the open-source mt76 driver, which uses hostapd instead of mt_wifi. Turning off WPS does not help.
 
 AUDITED.tech — what to do and the full brief." width="1080" height="1350">
         </figure>
@@ -391,12 +392,13 @@ AUDITED.tech — what to do and the full brief." width="1080" height="1350">
               <span class="net-count" data-for="x"></span>
               <button class="mini" type="button" data-copy="cap-x">Copy</button>
             </div>
-            <textarea id="cap-x" data-caption="x" rows="4" spellcheck="false">AUDITED — 26 Dec · 4 stories
+            <textarea id="cap-x" data-caption="x" rows="4" spellcheck="false">AUDITED — 26 Dec · 5 stories
 
 1. Dokploy — command injection in patch path
 2. HAProxy — OCSP heap overflow
 3. MongoDB Ops Manager — Backup API leaks creds
 4. Tails 7.19.1 — kernel and boot fixes
+5. MediaTek mt_wifi — WPA2/WPA3 bypass, no fix
 https://audited.tech/d/2026-12-26/</textarea>
           </div>
 
@@ -406,12 +408,13 @@ https://audited.tech/d/2026-12-26/</textarea>
               <span class="net-count" data-for="bluesky"></span>
               <button class="mini" type="button" data-copy="cap-bluesky">Copy</button>
             </div>
-            <textarea id="cap-bluesky" data-caption="bluesky" rows="4" spellcheck="false">AUDITED — 26 Dec · 4 stories
+            <textarea id="cap-bluesky" data-caption="bluesky" rows="4" spellcheck="false">AUDITED — 26 Dec · 5 stories
 
 1. Dokploy — command injection in patch path
 2. HAProxy — OCSP heap overflow
 3. MongoDB Ops Manager — Backup API leaks creds
 4. Tails 7.19.1 — kernel and boot fixes
+5. MediaTek mt_wifi — WPA2/WPA3 bypass, no fix
 https://audited.tech/d/2026-12-26/</textarea>
           </div>
 
@@ -421,12 +424,13 @@ https://audited.tech/d/2026-12-26/</textarea>
               <span class="net-count" data-for="mastodon"></span>
               <button class="mini" type="button" data-copy="cap-mastodon">Copy</button>
             </div>
-            <textarea id="cap-mastodon" data-caption="mastodon" rows="4" spellcheck="false">AUDITED — 26 Dec · 4 stories
+            <textarea id="cap-mastodon" data-caption="mastodon" rows="4" spellcheck="false">AUDITED — 26 Dec · 5 stories
 
 1. Dokploy — command injection in patch path
 2. HAProxy — OCSP heap overflow
 3. MongoDB Ops Manager — Backup API leaks creds
 4. Tails 7.19.1 — kernel and boot fixes
+5. MediaTek mt_wifi — WPA2/WPA3 bypass, no fix
 https://audited.tech/d/2026-12-26/</textarea>
           </div>
 
@@ -442,6 +446,7 @@ https://audited.tech/d/2026-12-26/</textarea>
 2. HAProxy — OCSP heap overflow
 3. MongoDB Ops Manager — Backup API leaks creds
 4. Tails 7.19.1 — kernel and boot fixes
+5. MediaTek mt_wifi — WPA2/WPA3 bypass, no fix
 
 What to do + full brief: https://audited.tech/d/2026-12-26/</textarea>
           </div>
@@ -452,12 +457,13 @@ What to do + full brief: https://audited.tech/d/2026-12-26/</textarea>
               <span class="net-count" data-for="facebook"></span>
               <button class="mini" type="button" data-copy="cap-facebook">Copy</button>
             </div>
-            <textarea id="cap-facebook" data-caption="facebook" rows="4" spellcheck="false">AUDITED — 26 Dec · 4 stories
+            <textarea id="cap-facebook" data-caption="facebook" rows="4" spellcheck="false">AUDITED — 26 Dec · 5 stories
 
 1. Dokploy — command injection in patch path
 2. HAProxy — OCSP heap overflow
 3. MongoDB Ops Manager — Backup API leaks creds
 4. Tails 7.19.1 — kernel and boot fixes
+5. MediaTek mt_wifi — WPA2/WPA3 bypass, no fix
 https://audited.tech/d/2026-12-26/</textarea>
           </div>
 
@@ -467,12 +473,13 @@ https://audited.tech/d/2026-12-26/</textarea>
               <span class="net-count" data-for="linkedin"></span>
               <button class="mini" type="button" data-copy="cap-linkedin">Copy</button>
             </div>
-            <textarea id="cap-linkedin" data-caption="linkedin" rows="4" spellcheck="false">AUDITED — 26 Dec · 4 stories
+            <textarea id="cap-linkedin" data-caption="linkedin" rows="4" spellcheck="false">AUDITED — 26 Dec · 5 stories
 
 1. Dokploy — command injection in patch path
 2. HAProxy — OCSP heap overflow
 3. MongoDB Ops Manager — Backup API leaks creds
 4. Tails 7.19.1 — kernel and boot fixes
+5. MediaTek mt_wifi — WPA2/WPA3 bypass, no fix
 https://audited.tech/d/2026-12-26/</textarea>
           </div>
         </div>
@@ -615,7 +622,7 @@ https://audited.tech/d/2026-12-26/</textarea>
 </script>
 <script>
 (function(){
-  var SHARE = {"x": "AUDITED \u2014 26 Dec \u00b7 4 stories\n\n1. Dokploy \u2014 command injection in patch path\n2. HAProxy \u2014 OCSP heap overflow\n3. MongoDB Ops Manager \u2014 Backup API leaks creds\n4. Tails 7.19.1 \u2014 kernel and boot fixes\nhttps://audited.tech/d/2026-12-26/", "bluesky": "AUDITED \u2014 26 Dec \u00b7 4 stories\n\n1. Dokploy \u2014 command injection in patch path\n2. HAProxy \u2014 OCSP heap overflow\n3. MongoDB Ops Manager \u2014 Backup API leaks creds\n4. Tails 7.19.1 \u2014 kernel and boot fixes\nhttps://audited.tech/d/2026-12-26/", "mastodon": "AUDITED \u2014 26 Dec \u00b7 4 stories\n\n1. Dokploy \u2014 command injection in patch path\n2. HAProxy \u2014 OCSP heap overflow\n3. MongoDB Ops Manager \u2014 Backup API leaks creds\n4. Tails 7.19.1 \u2014 kernel and boot fixes\nhttps://audited.tech/d/2026-12-26/", "telegram": "AUDITED \u2014 Daily brief \u00b7 26 Dec\n\n1. Dokploy \u2014 command injection in patch path\n2. HAProxy \u2014 OCSP heap overflow\n3. MongoDB Ops Manager \u2014 Backup API leaks creds\n4. Tails 7.19.1 \u2014 kernel and boot fixes\n\nWhat to do + full brief: https://audited.tech/d/2026-12-26/", "facebook": "AUDITED \u2014 26 Dec \u00b7 4 stories\n\n1. Dokploy \u2014 command injection in patch path\n2. HAProxy \u2014 OCSP heap overflow\n3. MongoDB Ops Manager \u2014 Backup API leaks creds\n4. Tails 7.19.1 \u2014 kernel and boot fixes\nhttps://audited.tech/d/2026-12-26/", "linkedin": "AUDITED \u2014 26 Dec \u00b7 4 stories\n\n1. Dokploy \u2014 command injection in patch path\n2. HAProxy \u2014 OCSP heap overflow\n3. MongoDB Ops Manager \u2014 Backup API leaks creds\n4. Tails 7.19.1 \u2014 kernel and boot fixes\nhttps://audited.tech/d/2026-12-26/"};
+  var SHARE = {"x": "AUDITED \u2014 26 Dec \u00b7 5 stories\n\n1. Dokploy \u2014 command injection in patch path\n2. HAProxy \u2014 OCSP heap overflow\n3. MongoDB Ops Manager \u2014 Backup API leaks creds\n4. Tails 7.19.1 \u2014 kernel and boot fixes\n5. MediaTek mt_wifi \u2014 WPA2/WPA3 bypass, no fix\nhttps://audited.tech/d/2026-12-26/", "bluesky": "AUDITED \u2014 26 Dec \u00b7 5 stories\n\n1. Dokploy \u2014 command injection in patch path\n2. HAProxy \u2014 OCSP heap overflow\n3. MongoDB Ops Manager \u2014 Backup API leaks creds\n4. Tails 7.19.1 \u2014 kernel and boot fixes\n5. MediaTek mt_wifi \u2014 WPA2/WPA3 bypass, no fix\nhttps://audited.tech/d/2026-12-26/", "mastodon": "AUDITED \u2014 26 Dec \u00b7 5 stories\n\n1. Dokploy \u2014 command injection in patch path\n2. HAProxy \u2014 OCSP heap overflow\n3. MongoDB Ops Manager \u2014 Backup API leaks creds\n4. Tails 7.19.1 \u2014 kernel and boot fixes\n5. MediaTek mt_wifi \u2014 WPA2/WPA3 bypass, no fix\nhttps://audited.tech/d/2026-12-26/", "telegram": "AUDITED \u2014 Daily brief \u00b7 26 Dec\n\n1. Dokploy \u2014 command injection in patch path\n2. HAProxy \u2014 OCSP heap overflow\n3. MongoDB Ops Manager \u2014 Backup API leaks creds\n4. Tails 7.19.1 \u2014 kernel and boot fixes\n5. MediaTek mt_wifi \u2014 WPA2/WPA3 bypass, no fix\n\nWhat to do + full brief: https://audited.tech/d/2026-12-26/", "facebook": "AUDITED \u2014 26 Dec \u00b7 5 stories\n\n1. Dokploy \u2014 command injection in patch path\n2. HAProxy \u2014 OCSP heap overflow\n3. MongoDB Ops Manager \u2014 Backup API leaks creds\n4. Tails 7.19.1 \u2014 kernel and boot fixes\n5. MediaTek mt_wifi \u2014 WPA2/WPA3 bypass, no fix\nhttps://audited.tech/d/2026-12-26/", "linkedin": "AUDITED \u2014 26 Dec \u00b7 5 stories\n\n1. Dokploy \u2014 command injection in patch path\n2. HAProxy \u2014 OCSP heap overflow\n3. MongoDB Ops Manager \u2014 Backup API leaks creds\n4. Tails 7.19.1 \u2014 kernel and boot fixes\n5. MediaTek mt_wifi \u2014 WPA2/WPA3 bypass, no fix\nhttps://audited.tech/d/2026-12-26/"};
   var CANONICAL = "https://audited.tech/d/2026-12-26/";
   var urlInput = document.getElementById('post-url');
   if(!urlInput){return;}

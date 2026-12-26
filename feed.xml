@@ -12,7 +12,7 @@
       <link>https://audited.tech/d/2026-12-26/</link>
       <guid isPermaLink="true">https://audited.tech/d/2026-12-26/</guid>
       <pubDate>Sat, 26 Dec 2026 09:00:00 +0300</pubDate>
-      <description><![CDATA[<p>Four flaws, four fixes. Plain language — what happened, why it matters, what to do next.</p><ol><li><a href="https://audited.tech/news/dokploy-command-injection/">Dokploy patch path allows command injection</a></li><li><a href="https://audited.tech/news/haproxy-ocsp-heap-overflow/">HAProxy OCSP request heap overflow</a></li><li><a href="https://audited.tech/news/mongodb-ops-manager-backup-api-credentials/">MongoDB Ops Manager Backup API leaked credentials</a></li><li><a href="https://audited.tech/news/tails-7-19-1-kernel-boot-fixes/">Tails 7.19.1 fixes kernel flaws and boot issues</a></li></ol>]]></description>
+      <description><![CDATA[<p>Five stories. Plain language — what happened, why it matters, what to do next.</p><ol><li><a href="https://audited.tech/news/dokploy-command-injection/">Dokploy patch path allows command injection</a></li><li><a href="https://audited.tech/news/haproxy-ocsp-heap-overflow/">HAProxy OCSP request heap overflow</a></li><li><a href="https://audited.tech/news/mongodb-ops-manager-backup-api-credentials/">MongoDB Ops Manager Backup API leaked credentials</a></li><li><a href="https://audited.tech/news/tails-7-19-1-kernel-boot-fixes/">Tails 7.19.1 fixes kernel flaws and boot issues</a></li><li><a href="https://audited.tech/news/mediatek-mt-wifi-wpa-bypass/">MediaTek mt_wifi WPA2/WPA3 bypass remains unpatched</a></li></ol>]]></description>
     </item>
     <item>
       <title>AUDITED Daily — 25 Dec 2026</title>

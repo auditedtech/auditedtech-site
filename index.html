@@ -411,6 +411,22 @@ a{color:inherit;text-decoration:none}
           </div>
         </div>
       </article>
+      <article class="item reveal">
+        <div class="item-meta">
+          <span class="date">26 Dec 2026</span>
+          <span class="cat">Vulnerability</span>
+        </div>
+        <div class="body">
+          <h3><a href="news/mediatek-mt-wifi-wpa-bypass/">MediaTek mt_wifi WPA2/WPA3 bypass remains unpatched</a></h3>
+          <p class="dek">A researcher has published a set of vulnerabilities and proof-of-concept code for MediaTek&#x27;s proprietary `mt_wifi` Wi-Fi access point driver. The disclosure was posted to oss-security without prior coordination with MediaTek and was tested over the air against a GL.iNet GL-MT6000 running firmware 4.11.4 with mt_wifi 7.6.7.1.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">MediaTek&#x27;s own 7.6.7.3 source contains fixes for some related issues, but the researcher says they are absent from the 7.6.x firmware images he examined, including all vendor builds checked. No CVE was assigned for the main bypasses; CVE-2025-20674 covers WPA2 frame injection and CVE-2024-20137 is related to client disconnection. The practical mitigation for supported hardware is to move to OpenWrt with the open-source mt76 driver, which uses hostapd instead of mt_wifi. Turning off WPS does not help.</span></p>
+          <div class="item-foot">
+            <a class="src" href="https://www.openwall.com/lists/oss-security/2026/12/12/5" target="_blank" rel="noopener">oss-security</a>
+            <a class="cta" href="news/mediatek-mt-wifi-wpa-bypass/">Full story <b>→</b></a>
+            <a class="cta" href="https://www.openwall.com/lists/oss-security/2026/12/12/5" target="_blank" rel="noopener">Read original <b>→</b></a>
+          </div>
+        </div>
+      </article>
     </div>
   </section>
 </main>

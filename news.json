@@ -11,10 +11,10 @@
   "card_url": "https://audited.tech/assets/cards/2026-12-26.png",
   "card_width": 1080,
   "card_height": 1350,
-  "share_body": "AUDITED — Daily brief · 26 Dec\n\n1. Dokploy — command injection in patch path\n2. HAProxy — OCSP heap overflow\n3. MongoDB Ops Manager — Backup API leaks creds\n4. Tails 7.19.1 — kernel and boot fixes\n\nWhat to do + full brief:",
-  "share_text": "AUDITED — Daily brief · 26 Dec\n\n1. Dokploy — command injection in patch path\n2. HAProxy — OCSP heap overflow\n3. MongoDB Ops Manager — Backup API leaks creds\n4. Tails 7.19.1 — kernel and boot fixes\n\nWhat to do + full brief: https://audited.tech/d/2026-12-26/",
+  "share_body": "AUDITED — Daily brief · 26 Dec\n\n1. Dokploy — command injection in patch path\n2. HAProxy — OCSP heap overflow\n3. MongoDB Ops Manager — Backup API leaks creds\n4. Tails 7.19.1 — kernel and boot fixes\n5. MediaTek mt_wifi — WPA2/WPA3 bypass, no fix\n\nWhat to do + full brief:",
+  "share_text": "AUDITED — Daily brief · 26 Dec\n\n1. Dokploy — command injection in patch path\n2. HAProxy — OCSP heap overflow\n3. MongoDB Ops Manager — Backup API leaks creds\n4. Tails 7.19.1 — kernel and boot fixes\n5. MediaTek mt_wifi — WPA2/WPA3 bypass, no fix\n\nWhat to do + full brief: https://audited.tech/d/2026-12-26/",
   "share_limits": {
-    "x_weighted": 246,
+    "x_weighted": 293,
     "x_max": 280,
     "bluesky_max": 300,
     "mastodon_max": 500
@@ -101,6 +101,23 @@
       "source_url": "https://tails.net/news/version_7.19.1/",
       "path": "news/tails-7-19-1-kernel-boot-fixes/",
       "url": "https://audited.tech/news/tails-7-19-1-kernel-boot-fixes/"
+    },
+    {
+      "slug": "mediatek-mt-wifi-wpa-bypass",
+      "edition": "2026-12-26",
+      "date": "2026-12-26",
+      "date_label": "26 Dec 2026",
+      "cat": "Vulnerability",
+      "title": "MediaTek mt_wifi WPA2/WPA3 bypass remains unpatched",
+      "card_title": "MediaTek mt_wifi WPA2/WPA3 bypass",
+      "card_note": "MediaTek mt_wifi 7.6.x · no fix yet",
+      "share_line": "MediaTek mt_wifi — WPA2/WPA3 bypass, no fix",
+      "dek": "A researcher has published a set of vulnerabilities and proof-of-concept code for MediaTek's proprietary `mt_wifi` Wi-Fi access point driver. The disclosure was posted to oss-security without prior coordination with MediaTek and was tested over the air against a GL.iNet GL-MT6000 running firmware 4.11.4 with mt_wifi 7.6.7.1.",
+      "advice": "MediaTek's own 7.6.7.3 source contains fixes for some related issues, but the researcher says they are absent from the 7.6.x firmware images he examined, including all vendor builds checked. No CVE was assigned for the main bypasses; CVE-2025-20674 covers WPA2 frame injection and CVE-2024-20137 is related to client disconnection. The practical mitigation for supported hardware is to move to OpenWrt with the open-source mt76 driver, which uses hostapd instead of mt_wifi. Turning off WPS does not help.",
+      "source_name": "oss-security",
+      "source_url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "path": "news/mediatek-mt-wifi-wpa-bypass/",
+      "url": "https://audited.tech/news/mediatek-mt-wifi-wpa-bypass/"
     }
   ]
 }
