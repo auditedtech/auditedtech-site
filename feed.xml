@@ -5,8 +5,15 @@
     <link>https://audited.tech/</link>
     <description>Security stories in plain language — what happened, why it matters, and what to do next.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:00:00 +0300</lastBuildDate>
     <atom:link href="https://audited.tech/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AUDITED Daily — 27 Dec 2026</title>
+      <link>https://audited.tech/d/2026-12-27/</link>
+      <guid isPermaLink="true">https://audited.tech/d/2026-12-27/</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0300</pubDate>
+      <description><![CDATA[<p>Four stories. Plain language — what happened, why it matters, what to do next.</p><ol><li><a href="https://audited.tech/news/nexi-card-breach/">Nexi discloses card data breach affecting about 42,000 transactions</a></li><li><a href="https://audited.tech/news/orlando-health-artex/">Orlando Health confirms ARTEX AI-powered cyberattack</a></li><li><a href="https://audited.tech/news/apache-mina-sshd-gssapi-bypass/">Apache MINA SSHD fixes gssapi-with-mic auth bypass</a></li><li><a href="https://audited.tech/news/stormbamboo-nepal-tibet-sliver/">StormBamboo uses Nepal-Tibet flood lures to deliver Sliver</a></li></ol>]]></description>
+    </item>
     <item>
       <title>AUDITED Daily — 26 Dec 2026</title>
       <link>https://audited.tech/d/2026-12-26/</link>

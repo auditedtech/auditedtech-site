@@ -20,10 +20,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AUDITED — Security news">
 <meta name="twitter:description" content="Security news in plain language: what happened, why it matters, and what to do next.">
-<meta property="og:image" content="https://audited.tech/assets/cards/2026-12-26.png">
+<meta property="og:image" content="https://audited.tech/assets/cards/2026-12-27.png">
 <meta property="og:image:width" content="1080">
 <meta property="og:image:height" content="1350">
-<meta name="twitter:image" content="https://audited.tech/assets/cards/2026-12-26.png">
+<meta name="twitter:image" content="https://audited.tech/assets/cards/2026-12-27.png">
 <style>
 /* tokens */
 :root{
@@ -344,86 +344,70 @@ a{color:inherit;text-decoration:none}
   <section class="feed" id="news" aria-labelledby="fh">
     <div class="sec-head reveal">
       <h2 id="fh">Latest</h2>
-      <p class="mono dim" style="margin:0">26 Dec 2026 · <a class="sec-link" href="archive/">Archive →</a></p>
+      <p class="mono dim" style="margin:0">27 Dec 2026 · <a class="sec-link" href="archive/">Archive →</a></p>
     </div>
     <div id="list">
       <article class="item reveal">
         <div class="item-meta">
-          <span class="date">26 Dec 2026</span>
-          <span class="cat">Vulnerability</span>
+          <span class="date">27 Dec 2026</span>
+          <span class="cat">Breach</span>
         </div>
         <div class="body">
-          <h3><a href="news/dokploy-command-injection/">Dokploy patch path allows command injection</a></h3>
-          <p class="dek">Dokploy has fixed CVE-2026-159640, a critical OS command injection and path traversal vulnerability in its patch handling. The issue is rated CVSS 4.0 9.4 and CVSS 3.1 9.9 (Critical), with vector AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">update Dokploy to 0.31.0 or later. Review users and roles with permission to create services and patches; remove unnecessary permissions. Inspect stored patch records and deployment logs for command substitutions, `../` paths, or unexpected file changes outside application directories. If compromise is suspected, rotate credentials available to affected Dokploy projects and audit host-level changes.</span></p>
+          <h3><a href="news/nexi-card-breach/">Nexi discloses card data breach affecting about 42,000 transactions</a></h3>
+          <p class="dek">Nexi, one of Italy&#x27;s largest payments groups, has disclosed unauthorized access to its systems that allowed attackers to obtain payment transaction data. The company says the incident was detected on December 10, 2026.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">review recent card transactions and notifications, enable transaction alerts where available, and report unrecognized activity to the issuing bank. For issuers and payment processors: use the notified card ranges for enhanced fraud monitoring and consider risk-based reissuance where appropriate. The company says it has informed the payment schemes so they can apply additional security measures.</span></p>
           <div class="item-foot">
-            <a class="src" href="https://www.cve.org/CVERecord?id=CVE-2026-159640" target="_blank" rel="noopener">CVE.org</a>
-            <a class="cta" href="news/dokploy-command-injection/">Full story <b>→</b></a>
-            <a class="cta" href="https://www.cve.org/CVERecord?id=CVE-2026-159640" target="_blank" rel="noopener">Read original <b>→</b></a>
+            <a class="src" href="https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali" target="_blank" rel="noopener">Nexi</a>
+            <a class="cta" href="news/nexi-card-breach/">Full story <b>→</b></a>
+            <a class="cta" href="https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali" target="_blank" rel="noopener">Read original <b>→</b></a>
           </div>
         </div>
       </article>
       <article class="item reveal">
         <div class="item-meta">
-          <span class="date">26 Dec 2026</span>
-          <span class="cat">Vulnerability</span>
+          <span class="date">27 Dec 2026</span>
+          <span class="cat">Breach</span>
         </div>
         <div class="body">
-          <h3><a href="news/haproxy-ocsp-heap-overflow/">HAProxy OCSP request heap overflow</a></h3>
-          <p class="dek">HAProxy has fixed CVE-2026-159626, a heap-based buffer overflow in OCSP request handling. The issue is rated CVSS 3.1 8.2 and CVSS 4.0 8.8 (High) with vector AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">update to HAProxy 3.5.2 or later. If the update cannot be applied immediately, disable `do-ocsp-request` on TLS frontends that accept client certificates, or restrict which client certificates can reach the affected frontend. Monitor HAProxy logs and process supervision for repeated worker crashes. After patching, verify the running binary version, because packaged builds may lag behind the upstream release.</span></p>
+          <h3><a href="news/orlando-health-artex/">Orlando Health confirms ARTEX AI-powered cyberattack</a></h3>
+          <p class="dek">Orlando Health, a large healthcare system in Florida, has confirmed that recent IT disruptions were caused by a cyberattack using ARTEX, an AI-enabled offensive framework. In updates published on its website, the organization says it began taking selected technology systems offline on the evening of December 20 to protect patients, employees, and the organization.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">healthcare and critical-infrastructure organizations should review exposure to ARTEX tradecraft, segment networks, verify offline backups, enforce MFA and password resets, and prepare manual downtime procedures. Patients should expect continued delays and follow Orlando Health updates for restoration of MyChart and other services.</span></p>
           <div class="item-foot">
-            <a class="src" href="https://www.cve.org/CVERecord?id=CVE-2026-159626" target="_blank" rel="noopener">CVE.org</a>
-            <a class="cta" href="news/haproxy-ocsp-heap-overflow/">Full story <b>→</b></a>
-            <a class="cta" href="https://www.cve.org/CVERecord?id=CVE-2026-159626" target="_blank" rel="noopener">Read original <b>→</b></a>
+            <a class="src" href="https://www.orlandohealth.com/updates" target="_blank" rel="noopener">Orlando Health</a>
+            <a class="cta" href="news/orlando-health-artex/">Full story <b>→</b></a>
+            <a class="cta" href="https://www.orlandohealth.com/updates" target="_blank" rel="noopener">Read original <b>→</b></a>
           </div>
         </div>
       </article>
       <article class="item reveal">
         <div class="item-meta">
-          <span class="date">26 Dec 2026</span>
+          <span class="date">27 Dec 2026</span>
           <span class="cat">Vulnerability</span>
         </div>
         <div class="body">
-          <h3><a href="news/mongodb-ops-manager-backup-api-credentials/">MongoDB Ops Manager Backup API leaked credentials</a></h3>
-          <p class="dek">MongoDB has disclosed CVE-2026-159612, a credential exposure flaw in Ops Manager. The CVE record says the public administrative Backup API could return stored backing-store database usernames and passwords in cleartext instead of masking them.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">update Ops Manager to a fixed release, review the list of users with the global read-only role, and inspect Backup API access logs for unusual or unexpected requests. Rotate the backing-store database credentials that may have been returned by the API. If the API was reachable from untrusted networks, restrict access to the Ops Manager administrative interface and treat exposed backup credentials as compromised until rotation is complete.</span></p>
+          <h3><a href="news/apache-mina-sshd-gssapi-bypass/">Apache MINA SSHD fixes gssapi-with-mic auth bypass</a></h3>
+          <p class="dek">The Apache Software Foundation has published CVE-2026-113878, an authentication flaw in Apache MINA SSHD. MINA SSHD is a Java library for client- and server-side SSH implementations.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Upgrade Apache MINA SSHD to 2.21.0 or 3.0.0-M8. Because the library is embedded in Java applications, check dependency manifests, application servers, CI artifacts and container images — the version may not be visible from the SSH banner or host package manager. The gssapi-with-mic issue only matters where GSSAPI authentication is enabled, but upgrading fixes the whole set of six CVEs.</span></p>
           <div class="item-foot">
-            <a class="src" href="https://www.cve.org/CVERecord?id=CVE-2026-159612" target="_blank" rel="noopener">CVE.org</a>
-            <a class="cta" href="news/mongodb-ops-manager-backup-api-credentials/">Full story <b>→</b></a>
-            <a class="cta" href="https://www.cve.org/CVERecord?id=CVE-2026-159612" target="_blank" rel="noopener">Read original <b>→</b></a>
+            <a class="src" href="https://www.openwall.com/lists/oss-security/2026/12/26/7" target="_blank" rel="noopener">oss-security</a>
+            <a class="cta" href="news/apache-mina-sshd-gssapi-bypass/">Full story <b>→</b></a>
+            <a class="cta" href="https://www.openwall.com/lists/oss-security/2026/12/26/7" target="_blank" rel="noopener">Read original <b>→</b></a>
           </div>
         </div>
       </article>
       <article class="item reveal">
         <div class="item-meta">
-          <span class="date">26 Dec 2026</span>
-          <span class="cat">Privacy</span>
+          <span class="date">27 Dec 2026</span>
+          <span class="cat">Breach</span>
         </div>
         <div class="body">
-          <h3><a href="news/tails-7-19-1-kernel-boot-fixes/">Tails 7.19.1 fixes kernel flaws and boot issues</a></h3>
-          <p class="dek">Tails has released 7.19.1 as an unscheduled security and bug-fix update. The release notes say it fixes several security vulnerabilities in the Linux kernel and problems starting Tails 7.19 on some computers.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">update to Tails 7.19.1 through the built-in upgrader or by manual upgrade. Verify that the system boots on the target hardware and that Persistent Storage remains intact. When creating new USB media, use the USB image rather than the ISO image unless the ISO workflow is specifically required.</span></p>
+          <h3><a href="news/stormbamboo-nepal-tibet-sliver/">StormBamboo uses Nepal-Tibet flood lures to deliver Sliver</a></h3>
+          <p class="dek">Volexity has published research on a China-nexus espionage campaign attributed to StormBamboo (formerly StormCloud), a group that overlaps with clusters tracked as Bronze Highland, Daggerfly, and Evasive Panda. The campaign uses lures related to the August 2026 Nepal-Tibet floods to deliver the Sliver implant to Tibetan organizations and other targets.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Organizations in Tibetan, Nepalese and broader human-rights or government ecosystems should search for Volexity’s IOCs, inspect mail gateways and endpoints for HEADACHE and Sliver, and block the listed domains. Treat flood-themed lures and archives about missing persons as suspicious; there is no direct victim confirmation yet.</span></p>
           <div class="item-foot">
-            <a class="src" href="https://tails.net/news/version_7.19.1/" target="_blank" rel="noopener">Tails</a>
-            <a class="cta" href="news/tails-7-19-1-kernel-boot-fixes/">Full story <b>→</b></a>
-            <a class="cta" href="https://tails.net/news/version_7.19.1/" target="_blank" rel="noopener">Read original <b>→</b></a>
-          </div>
-        </div>
-      </article>
-      <article class="item reveal">
-        <div class="item-meta">
-          <span class="date">26 Dec 2026</span>
-          <span class="cat">Vulnerability</span>
-        </div>
-        <div class="body">
-          <h3><a href="news/mediatek-mt-wifi-wpa-bypass/">MediaTek mt_wifi WPA2/WPA3 bypass remains unpatched</a></h3>
-          <p class="dek">A researcher has published a set of vulnerabilities and proof-of-concept code for MediaTek&#x27;s proprietary `mt_wifi` Wi-Fi access point driver. The disclosure was posted to oss-security without prior coordination with MediaTek and was tested over the air against a GL.iNet GL-MT6000 running firmware 4.11.4 with mt_wifi 7.6.7.1.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">MediaTek&#x27;s own 7.6.7.3 source contains fixes for some related issues, but the researcher says they are absent from the 7.6.x firmware images he examined, including all vendor builds checked. No CVE was assigned for the main bypasses; CVE-2025-20674 covers WPA2 frame injection and CVE-2024-20137 is related to client disconnection. The practical mitigation for supported hardware is to move to OpenWrt with the open-source mt76 driver, which uses hostapd instead of mt_wifi. Turning off WPS does not help.</span></p>
-          <div class="item-foot">
-            <a class="src" href="https://www.openwall.com/lists/oss-security/2026/12/12/5" target="_blank" rel="noopener">oss-security</a>
-            <a class="cta" href="news/mediatek-mt-wifi-wpa-bypass/">Full story <b>→</b></a>
-            <a class="cta" href="https://www.openwall.com/lists/oss-security/2026/12/12/5" target="_blank" rel="noopener">Read original <b>→</b></a>
+            <a class="src" href="https://www.volexity.com/blog/2026/12/10/stormbamboo-exploits-a-disaster-in-nepal-for-targeted-spear-phishing/" target="_blank" rel="noopener">Volexity</a>
+            <a class="cta" href="news/stormbamboo-nepal-tibet-sliver/">Full story <b>→</b></a>
+            <a class="cta" href="https://www.volexity.com/blog/2026/12/10/stormbamboo-exploits-a-disaster-in-nepal-for-targeted-spear-phishing/" target="_blank" rel="noopener">Read original <b>→</b></a>
           </div>
         </div>
       </article>
