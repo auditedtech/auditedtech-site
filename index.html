@@ -20,10 +20,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AUDITED — Security news">
 <meta name="twitter:description" content="Security news in plain language: what happened, why it matters, and what to do next.">
-<meta property="og:image" content="https://audited.tech/assets/cards/2026-12-28.png">
+<meta property="og:image" content="https://audited.tech/assets/cards/2026-12-29.png">
 <meta property="og:image:width" content="1080">
 <meta property="og:image:height" content="1350">
-<meta name="twitter:image" content="https://audited.tech/assets/cards/2026-12-28.png">
+<meta name="twitter:image" content="https://audited.tech/assets/cards/2026-12-29.png">
 <style>
 /* tokens */
 :root{
@@ -346,118 +346,150 @@ a{color:inherit;text-decoration:none}
   <section class="feed" id="news" aria-labelledby="fh">
     <div class="sec-head reveal">
       <h2 id="fh">Latest</h2>
-      <p class="mono dim" style="margin:0">28 Dec 2026 · <a class="sec-link" href="archive/">Archive →</a></p>
+      <p class="mono dim" style="margin:0">29 Dec 2026 · <a class="sec-link" href="archive/">Archive →</a></p>
     </div>
     <div id="list">
       <article class="item reveal">
         <div class="item-meta">
-          <span class="date">28 Dec 2026</span>
-          <span class="cat">Vulnerability</span>
-        </div>
-        <div class="body">
-          <h3><a href="news/activemq-websocket-unauth-rce/">Apache ActiveMQ Classic flaw allows unauthenticated RCE through WebSocket connectors</a></h3>
-          <p class="dek">Apache has fixed a critical ActiveMQ Classic bug that lets an unauthenticated attacker run code when a WebSocket connector is reachable. The catch is configuration-dependent: old example configs enabled the connector on port 61614, and those settings can survive upgrades.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Upgrade to 5.19.13 or 6.4.1. Check the live config and port 61614, and disable or restrict WS/WSS connectors that are not needed. Review broker logs for unusual activity.</span></p>
-          <div class="item-foot">
-            <a class="src" href="https://lists.apache.org/thread/6lfpmrkq32xy9k93md6k12jyjo7fnltq" target="_blank" rel="noopener">Apache Software Foundation</a>
-            <a class="cta" href="news/activemq-websocket-unauth-rce/">Full story <b>→</b></a>
-            <a class="cta" href="https://lists.apache.org/thread/6lfpmrkq32xy9k93md6k12jyjo7fnltq" target="_blank" rel="noopener">Read original <b>→</b></a>
-          </div>
-        </div>
-      </article>
-      <article class="item reveal">
-        <div class="item-meta">
-          <span class="date">28 Dec 2026</span>
-          <span class="cat">Vulnerability</span>
-        </div>
-        <div class="body">
-          <h3><a href="news/halopsa-halo2shell-hosted-offline/">HaloPSA takes hosted instances offline after Halo2Shell exploit released</a></h3>
-          <p class="dek">Halo Service Solutions pulled all hosted HaloPSA instances offline after a public exploit chain called Halo2Shell showed how to reach code execution without a login. The vendor confirmed additional flaws; self-hosted customers had no fixed build at publication.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Self-hosted operators should block POST requests to /api/tickets and /api/kbarticle/vote at the WAF or stop the server until a fix is available. Check for unexpected admin API apps, password resets, attachment files, and wkhtmltoimage child processes; rotate exposed credentials.</span></p>
-          <div class="item-foot">
-            <a class="src" href="https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306" target="_blank" rel="noopener">Halo Service Solutions</a>
-            <a class="cta" href="news/halopsa-halo2shell-hosted-offline/">Full story <b>→</b></a>
-            <a class="cta" href="https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306" target="_blank" rel="noopener">Read original <b>→</b></a>
-          </div>
-        </div>
-      </article>
-      <article class="item reveal">
-        <div class="item-meta">
-          <span class="date">28 Dec 2026</span>
-          <span class="cat">Vulnerability</span>
-        </div>
-        <div class="body">
-          <h3><a href="news/vim-modeline-keycode-rce/">Vim modeline key-code flaw runs commands when a file is opened</a></h3>
-          <p class="dek">A crafted text file can execute commands as the user in terminal Vim before 9.2.1608 on Unix-like systems. A modeline can set terminal key codes despite modelinestrict, so a terminal reply is interpreted as keystrokes.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Update to 9.2.1611 or a vendor build with the 9.2.1608 fix. Until then, do not open untrusted files or tags files in terminal Vim. The same batch fixes five other flaws, including issues in Ruby and cucumber file handling and netrw.</span></p>
-          <div class="item-foot">
-            <a class="src" href="https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh" target="_blank" rel="noopener">Vim Project</a>
-            <a class="cta" href="news/vim-modeline-keycode-rce/">Full story <b>→</b></a>
-            <a class="cta" href="https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh" target="_blank" rel="noopener">Read original <b>→</b></a>
-          </div>
-        </div>
-      </article>
-      <article class="item reveal">
-        <div class="item-meta">
-          <span class="date">28 Dec 2026</span>
-          <span class="cat">Vulnerability</span>
-        </div>
-        <div class="body">
-          <h3><a href="news/convex-auth-phone-account-takeover/">Convex Auth phone sign-in bug allowed account takeover</a></h3>
-          <p class="dek">Convex Auth before 0.0.99 let an unauthenticated attacker take over accounts in apps that use phone sign-in, and a related bug allowed brute-forcing short verification codes. Convex Cloud received a temporary server-side fix, but self-hosted and local deployments need the package update.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Upgrade @convex-dev/auth to 0.0.99 or newer in every environment. Review sign-in and verification logs for unusual activity, and check phone sign-in configuration.</span></p>
-          <div class="item-foot">
-            <a class="src" href="https://github.com/advisories/GHSA-v5f6-vr9p-5pr6" target="_blank" rel="noopener">GitHub Advisory Database</a>
-            <a class="cta" href="news/convex-auth-phone-account-takeover/">Full story <b>→</b></a>
-            <a class="cta" href="https://github.com/advisories/GHSA-v5f6-vr9p-5pr6" target="_blank" rel="noopener">Read original <b>→</b></a>
-          </div>
-        </div>
-      </article>
-      <article class="item reveal">
-        <div class="item-meta">
-          <span class="date">28 Dec 2026</span>
-          <span class="cat">Vulnerability</span>
-        </div>
-        <div class="body">
-          <h3><a href="news/cacti-nginx-admin-bypass/">Cacti nginx misconfiguration lets an outsider create an admin</a></h3>
-          <p class="dek">On nginx setups that pass requests to PHP-FPM without checking that a file exists, a crafted path can make Cacti run an admin page while its login check sees the logout page. The project has published a fix suggestion, but no release includes it yet.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Restrict access to the Cacti web UI. Add a file-existence check to every nginx PHP location or set cgi.fix_pathinfo=0 in PHP-FPM after testing other apps. Review Cacti accounts for unexpected administrators and rotate SNMP community strings that may have been exposed.</span></p>
-          <div class="item-foot">
-            <a class="src" href="https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g" target="_blank" rel="noopener">Cacti Project</a>
-            <a class="cta" href="news/cacti-nginx-admin-bypass/">Full story <b>→</b></a>
-            <a class="cta" href="https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g" target="_blank" rel="noopener">Read original <b>→</b></a>
-          </div>
-        </div>
-      </article>
-      <article class="item reveal">
-        <div class="item-meta">
-          <span class="date">28 Dec 2026</span>
+          <span class="date">29 Dec 2026</span>
           <span class="cat">Breach</span>
         </div>
         <div class="body">
-          <h3><a href="news/mistral-vibe-sandboxes-breach/">Mistral AI says an intruder accessed some Vibe sandboxes</a></h3>
-          <p class="dek">Mistral AI told customers that an intruder reached a limited number of Vibe sandboxes created on November 3–4, potentially exposing GitHub source code, uploaded files, and session history. The company says it cannot confirm what was copied and has not published a public advisory.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Teams that ran Vibe tasks in early November should map those sandboxes, rotate every credential or secret they could have used, review Mistral GitHub App grants, and preserve available audit logs. Mistral should publish an advisory with the affected scope.</span></p>
+          <h3><a href="news/citrix-endpoint-management-cloud-breach/">Citrix Endpoint Management Cloud breach forces credential rotation</a></h3>
+          <p class="dek">Citrix says an attacker accessed its cloud Endpoint Management service and copied customer data on December 24. Every cloud customer is being told to rotate credentials and keys configured in the service, including encrypted values.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Rotate API and Apple VPP/DEP tokens, APNs and other certificates, AD/Entra ID and LDAP bind passwords, and Wi-Fi/VPN passwords distributed by policy. Review devices and accounts for activity since 24-DEC and warn users about phishing.</span></p>
           <div class="item-foot">
-            <a class="src" href="https://www.business-standard.com/world-news/france-s-mistral-ai-says-it-was-hit-by-security-incident-in-november-126122800106_1.html" target="_blank" rel="noopener">Bloomberg / Business Standard</a>
-            <a class="cta" href="news/mistral-vibe-sandboxes-breach/">Full story <b>→</b></a>
-            <a class="cta" href="https://www.business-standard.com/world-news/france-s-mistral-ai-says-it-was-hit-by-security-incident-in-november-126122800106_1.html" target="_blank" rel="noopener">Read original <b>→</b></a>
+            <a class="src" href="https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html" target="_blank" rel="noopener">The Hacker News</a>
+            <a class="cta" href="news/citrix-endpoint-management-cloud-breach/">Full story <b>→</b></a>
+            <a class="cta" href="https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html" target="_blank" rel="noopener">Read original <b>→</b></a>
           </div>
         </div>
       </article>
       <article class="item reveal">
         <div class="item-meta">
-          <span class="date">28 Dec 2026</span>
+          <span class="date">29 Dec 2026</span>
           <span class="cat">Breach</span>
         </div>
         <div class="body">
-          <h3><a href="news/vodafone-uk-customer-breach/">Vodafone UK breach affects fewer than 25,000 customers</a></h3>
-          <p class="dek">Vodafone found unauthorized access on December 22 and says fewer than 25,000 UK customers were affected. The data may include bank account numbers and sort codes, partial card details, and account information, but not PINs or passwords.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Customers should review bank and card statements and be cautious with messages that cite Vodafone account or device-purchase details. Vodafone should publish the access vector and say whether data was exfiltrated.</span></p>
+          <h3><a href="news/ansible-galaxy-compromise/">Ansible Galaxy offline after malicious collections target GitHub OAuth tokens</a></h3>
+          <p class="dek">Ansible Galaxy is offline after attackers uploaded malicious collections that ran in the registry&#x27;s import worker and tried to read users&#x27; GitHub OAuth tokens. No evidence yet shows tokens were taken; Galaxy rotated credentials and ended sessions.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Revoke the Ansible Galaxy OAuth app in GitHub, replace Galaxy API tokens, audit downloads since 7-DEC, preserve logs, and treat affected automation as compromised until reviewed; self-hosted galaxy_ng should set run_ansible_doc = False.</span></p>
           <div class="item-foot">
-            <a class="src" href="https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/" target="_blank" rel="noopener">BleepingComputer</a>
-            <a class="cta" href="news/vodafone-uk-customer-breach/">Full story <b>→</b></a>
-            <a class="cta" href="https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/" target="_blank" rel="noopener">Read original <b>→</b></a>
+            <a class="src" href="https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041" target="_blank" rel="noopener">Ansible Community</a>
+            <a class="cta" href="news/ansible-galaxy-compromise/">Full story <b>→</b></a>
+            <a class="cta" href="https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041" target="_blank" rel="noopener">Read original <b>→</b></a>
+          </div>
+        </div>
+      </article>
+      <article class="item reveal">
+        <div class="item-meta">
+          <span class="date">29 Dec 2026</span>
+          <span class="cat">Vulnerability</span>
+        </div>
+        <div class="body">
+          <h3><a href="news/mailcow-sogo-mailbox-exposure/">mailcow SOGo flaw can expose every mailbox on a server</a></h3>
+          <p class="dek">mailcow 2026-12b fixes an exploited SOGo flaw that lets an unauthenticated attacker read files inside the SOGo container. Those files can expose the Dovecot master credential and lead to every mailbox on the server.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Update to 2026-12b, rotate a manually set DOVECOT_MASTER_PASS, or set SKIP_SOGO=y or apply the nginx workaround if you cannot update; review SOGo and Dovecot logs.</span></p>
+          <div class="item-foot">
+            <a class="src" href="https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b" target="_blank" rel="noopener">mailcow</a>
+            <a class="cta" href="news/mailcow-sogo-mailbox-exposure/">Full story <b>→</b></a>
+            <a class="cta" href="https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b" target="_blank" rel="noopener">Read original <b>→</b></a>
+          </div>
+        </div>
+      </article>
+      <article class="item reveal">
+        <div class="item-meta">
+          <span class="date">29 Dec 2026</span>
+          <span class="cat">Breach</span>
+        </div>
+        <div class="body">
+          <h3><a href="news/university-arizona-cyberattack/">University of Arizona delays winter classes after cyberattack</a></h3>
+          <p class="dek">A Christmas Eve cyberattack forced the University of Arizona to shut down most systems requiring university IDs and passwords, including Microsoft 365. Winter classes are delayed and campus Wi-Fi remains down for more than 54,000 students.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Follow the university incident page for restoration updates, use alternative contact channels, and watch for phishing messages that reference the outage.</span></p>
+          <div class="item-foot">
+            <a class="src" href="https://it.arizona.edu/incident" target="_blank" rel="noopener">University of Arizona</a>
+            <a class="cta" href="news/university-arizona-cyberattack/">Full story <b>→</b></a>
+            <a class="cta" href="https://it.arizona.edu/incident" target="_blank" rel="noopener">Read original <b>→</b></a>
+          </div>
+        </div>
+      </article>
+      <article class="item reveal">
+        <div class="item-meta">
+          <span class="date">29 Dec 2026</span>
+          <span class="cat">Breach</span>
+        </div>
+        <div class="body">
+          <h3><a href="news/springer-nature-cyberattack/">Springer Nature cyberattack disrupts access to hundreds of journals</a></h3>
+          <p class="dek">Springer Nature says a cyber incident detected on December 24 led it to shut down multiple systems and platforms. Access to hundreds of journals and the submission and peer-review portal is disrupted, with no evidence yet that research records were affected.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Check status pages before relying on submission or peer-review deadlines; use alternative channels for time-sensitive work and expect intermittent access to Nature, BioMed Central, and other Springer journals.</span></p>
+          <div class="item-foot">
+            <a class="src" href="https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592" target="_blank" rel="noopener">Springer Nature</a>
+            <a class="cta" href="news/springer-nature-cyberattack/">Full story <b>→</b></a>
+            <a class="cta" href="https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592" target="_blank" rel="noopener">Read original <b>→</b></a>
+          </div>
+        </div>
+      </article>
+      <article class="item reveal">
+        <div class="item-meta">
+          <span class="date">29 Dec 2026</span>
+          <span class="cat">Vulnerability</span>
+        </div>
+        <div class="body">
+          <h3><a href="news/apache-httpclient-spki-pinning/">Apache HttpClient fixes two SPKI pinning bypasses</a></h3>
+          <p class="dek">Apache HttpClient 5.6–5.6.5 and 5.7 pre-releases had two flaws in certificate pinning: pins could match any certificate in the peer chain, and trailing-dot hostnames skipped pinning. Both are fixed in 5.6.6 and 5.7.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Upgrade to 5.6.6 or 5.7 and replace pins configured for intermediate or CA certificates with leaf-key pins; those non-leaf pins now fail closed. Test connections with trailing-dot hostnames and extra chain certificates.</span></p>
+          <div class="item-foot">
+            <a class="src" href="https://www.openwall.com/lists/oss-security/2026/12/28/11" target="_blank" rel="noopener">Apache Software Foundation</a>
+            <a class="cta" href="news/apache-httpclient-spki-pinning/">Full story <b>→</b></a>
+            <a class="cta" href="https://www.openwall.com/lists/oss-security/2026/12/28/11" target="_blank" rel="noopener">Read original <b>→</b></a>
+          </div>
+        </div>
+      </article>
+      <article class="item reveal">
+        <div class="item-meta">
+          <span class="date">29 Dec 2026</span>
+          <span class="cat">Vulnerability</span>
+        </div>
+        <div class="body">
+          <h3><a href="news/cisa-kev-rocket-cve-2026-155261/">CISA adds Rocket Terminal Emulator Web Edition flaw to KEV</a></h3>
+          <p class="dek">CISA added CVE-2026-155261 to its Known Exploited Vulnerabilities catalog after evidence of active exploitation. The flaw lets an unauthenticated attacker use Rocket Terminal Emulator Web Edition&#x27;s WebSocket interface to reach otherwise inaccessible hosts and networks.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Apply Rocket Software&#x27;s fix or mitigation, restrict the WebSocket interface, and review logs for unexpected WebSocket or outbound TCP connections; remove exposed instances from the internet until patched.</span></p>
+          <div class="item-foot">
+            <a class="src" href="https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">CISA</a>
+            <a class="cta" href="news/cisa-kev-rocket-cve-2026-155261/">Full story <b>→</b></a>
+            <a class="cta" href="https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">Read original <b>→</b></a>
+          </div>
+        </div>
+      </article>
+      <article class="item reveal">
+        <div class="item-meta">
+          <span class="date">29 Dec 2026</span>
+          <span class="cat">Vulnerability</span>
+        </div>
+        <div class="body">
+          <h3><a href="news/apache-airflow-providers-11cve/">Apache Airflow fixes 11 CVEs in provider packages</a></h3>
+          <p class="dek">Apache Airflow has patched 11 vulnerabilities across nine provider packages, including Keycloak, Kafka, Teradata, Samba, Snowflake, ClickHouse and Celery integrations. Some flaws allow data exposure, command injection, or token leakage depending on how the provider is configured.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Update every affected provider package; rerun airflow keycloak-auth-manager create-permissions for Keycloak; check Kafka and cloud connections for unexpected broker addresses.</span></p>
+          <div class="item-foot">
+            <a class="src" href="https://www.openwall.com/lists/oss-security/2026/12/28/3" target="_blank" rel="noopener">Apache Software Foundation</a>
+            <a class="cta" href="news/apache-airflow-providers-11cve/">Full story <b>→</b></a>
+            <a class="cta" href="https://www.openwall.com/lists/oss-security/2026/12/28/3" target="_blank" rel="noopener">Read original <b>→</b></a>
+          </div>
+        </div>
+      </article>
+      <article class="item reveal">
+        <div class="item-meta">
+          <span class="date">29 Dec 2026</span>
+          <span class="cat">Vulnerability</span>
+        </div>
+        <div class="body">
+          <h3><a href="news/net-saml2-cve-2026-160917/">Net::SAML2 SAML authentication bypass fixed in 0.91</a></h3>
+          <p class="dek">Net::SAML2 versions 0.86 through 0.90 let an attacker with any IdP-signed element authenticate as an arbitrary user when part of a SAML Response is encrypted. The flaw is fixed in version 0.91.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Update the Perl module to 0.91 or later in every application environment, check configurations using key_file, and review SAML logs for unusual nested signatures or Advice content.</span></p>
+          <div class="item-foot">
+            <a class="src" href="https://www.openwall.com/lists/oss-security/2026/12/29/2" target="_blank" rel="noopener">CPAN Security Group</a>
+            <a class="cta" href="news/net-saml2-cve-2026-160917/">Full story <b>→</b></a>
+            <a class="cta" href="https://www.openwall.com/lists/oss-security/2026/12/29/2" target="_blank" rel="noopener">Read original <b>→</b></a>
           </div>
         </div>
       </article>

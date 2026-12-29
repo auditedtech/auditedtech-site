@@ -5,8 +5,15 @@
     <link>https://audited.tech/</link>
     <description>Security stories in plain language — what happened, why it matters, and what to do next.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:00:00 +0300</lastBuildDate>
     <atom:link href="https://audited.tech/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AUDITED Daily — 29 Dec 2026</title>
+      <link>https://audited.tech/d/2026-12-29/</link>
+      <guid isPermaLink="true">https://audited.tech/d/2026-12-29/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0300</pubDate>
+      <description><![CDATA[<p>Nine stories. Plain language — what happened, why it matters, what to do next.</p><ol><li><a href="https://audited.tech/news/citrix-endpoint-management-cloud-breach/">Citrix Endpoint Management Cloud breach forces credential rotation</a></li><li><a href="https://audited.tech/news/ansible-galaxy-compromise/">Ansible Galaxy offline after malicious collections target GitHub OAuth tokens</a></li><li><a href="https://audited.tech/news/mailcow-sogo-mailbox-exposure/">mailcow SOGo flaw can expose every mailbox on a server</a></li><li><a href="https://audited.tech/news/university-arizona-cyberattack/">University of Arizona delays winter classes after cyberattack</a></li><li><a href="https://audited.tech/news/springer-nature-cyberattack/">Springer Nature cyberattack disrupts access to hundreds of journals</a></li><li><a href="https://audited.tech/news/apache-httpclient-spki-pinning/">Apache HttpClient fixes two SPKI pinning bypasses</a></li><li><a href="https://audited.tech/news/cisa-kev-rocket-cve-2026-155261/">CISA adds Rocket Terminal Emulator Web Edition flaw to KEV</a></li><li><a href="https://audited.tech/news/apache-airflow-providers-11cve/">Apache Airflow fixes 11 CVEs in provider packages</a></li><li><a href="https://audited.tech/news/net-saml2-cve-2026-160917/">Net::SAML2 SAML authentication bypass fixed in 0.91</a></li></ol>]]></description>
+    </item>
     <item>
       <title>AUDITED Daily — 28 Dec 2026</title>
       <link>https://audited.tech/d/2026-12-28/</link>
