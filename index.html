@@ -20,10 +20,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AUDITED — Security news">
 <meta name="twitter:description" content="Security news in plain language: what happened, why it matters, and what to do next.">
-<meta property="og:image" content="https://audited.tech/assets/cards/2026-12-30.png">
+<meta property="og:image" content="https://audited.tech/assets/cards/2026-12-31.png">
 <meta property="og:image:width" content="1080">
 <meta property="og:image:height" content="1350">
-<meta name="twitter:image" content="https://audited.tech/assets/cards/2026-12-30.png">
+<meta name="twitter:image" content="https://audited.tech/assets/cards/2026-12-31.png">
 <style>
 /* tokens */
 :root{
@@ -346,150 +346,134 @@ a{color:inherit;text-decoration:none}
   <section class="feed" id="news" aria-labelledby="fh">
     <div class="sec-head reveal">
       <h2 id="fh">Latest</h2>
-      <p class="mono dim" style="margin:0">30 Dec 2026 · <a class="sec-link" href="archive/">Archive →</a></p>
+      <p class="mono dim" style="margin:0">31 Dec 2026 · <a class="sec-link" href="archive/">Archive →</a></p>
     </div>
     <div id="list">
       <article class="item reveal">
         <div class="item-meta">
-          <span class="date">30 Dec 2026</span>
-          <span class="cat">Vulnerability</span>
-        </div>
-        <div class="body">
-          <h3><a href="news/confusedtcp-cve-2026-157840/">ConfusedTCP exposes Linux TCP/IP stack to remote memory corruption</a></h3>
-          <p class="dek">CVE-2026-157840 is a type-confusion flaw in the Linux IP/TCP stack that lets a remote unauthenticated attacker corrupt kernel memory and panic servers handling IPv4 and IPv6. Fixes are in 7.4, 7.3.11 and 6.18.71; older stable branches still need mitigations.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Update to a fixed kernel; if no patch is available, drop ICMPv4 destination-unreachable messages quoting 127.0.0.6 or disable IPv4 path MTU discovery.</span></p>
-          <div class="item-foot">
-            <a class="src" href="https://www.openwall.com/lists/oss-security/2026/12/29/9" target="_blank" rel="noopener">Openwall oss-security</a>
-            <a class="cta" href="news/confusedtcp-cve-2026-157840/">Full story <b>→</b></a>
-            <a class="cta" href="https://www.openwall.com/lists/oss-security/2026/12/29/9" target="_blank" rel="noopener">Read original <b>→</b></a>
-          </div>
-        </div>
-      </article>
-      <article class="item reveal">
-        <div class="item-meta">
-          <span class="date">30 Dec 2026</span>
-          <span class="cat">Vulnerability</span>
-        </div>
-        <div class="body">
-          <h3><a href="news/cisa-kev-glpi-carel-nu-validator/">CISA adds four exploited GLPI, CAREL and Nu.Validator flaws to KEV</a></h3>
-          <p class="dek">The Cybersecurity and Infrastructure Security Agency added four vulnerabilities with evidence of active exploitation to its Known Exploited Vulnerabilities catalog. They affect Teclib GLPI, pluginsGLPI GenericObject, CAREL boss supervisors and Validator Nu.Validator.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Patch to GLPI 9.5.2, GenericObject 2.14.15, CAREL Service Pack 1.15.0 and Nu.Validator 26.12.22; review admin sessions and privileged logins.</span></p>
-          <div class="item-foot">
-            <a class="src" href="https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">Cybersecurity and Infrastructure Security Agency</a>
-            <a class="cta" href="news/cisa-kev-glpi-carel-nu-validator/">Full story <b>→</b></a>
-            <a class="cta" href="https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">Read original <b>→</b></a>
-          </div>
-        </div>
-      </article>
-      <article class="item reveal">
-        <div class="item-meta">
-          <span class="date">30 Dec 2026</span>
-          <span class="cat">Vulnerability</span>
-        </div>
-        <div class="body">
-          <h3><a href="news/papercut-ng-mf-seven-flaws/">PaperCut patches seven flaws exploited in targeted attacks</a></h3>
-          <p class="dek">PaperCut released 26.0.8 and 25.0.15 for seven flaws in NG and MF, including critical Java deserialization and username-normalization issues. The vendor confirms targeted attacks chained up to four vulnerabilities to reach remote code execution.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Install 26.0.8 or 25.0.15, check for fake admin accounts and other indicators, and rebuild from a clean backup if compromise is suspected; 24.x has no fix.</span></p>
-          <div class="item-foot">
-            <a class="src" href="https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/" target="_blank" rel="noopener">PaperCut Knowledge Base</a>
-            <a class="cta" href="news/papercut-ng-mf-seven-flaws/">Full story <b>→</b></a>
-            <a class="cta" href="https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/" target="_blank" rel="noopener">Read original <b>→</b></a>
-          </div>
-        </div>
-      </article>
-      <article class="item reveal">
-        <div class="item-meta">
-          <span class="date">30 Dec 2026</span>
-          <span class="cat">Vulnerability</span>
-        </div>
-        <div class="body">
-          <h3><a href="news/livewire-ghsa-cj62-77f8-5j8p/">Livewire paginated components allow unauthenticated PHP code execution</a></h3>
-          <p class="dek">Livewire 4.3.2 through 4.4.13 let an unauthenticated attacker make the server sign crafted data and instantiate arbitrary classes, exposing APP_KEY and database records and allowing PHP execution. Components using WithPagination are reachable, including behind open registration.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Upgrade to Livewire 4.4.14; there is no workaround. Rotate APP_KEY and configuration secrets if the application may have been targeted.</span></p>
-          <div class="item-foot">
-            <a class="src" href="https://github.com/livewire/livewire/security/advisories/GHSA-cj62-77f8-5j8p" target="_blank" rel="noopener">Livewire GitHub Security Advisory</a>
-            <a class="cta" href="news/livewire-ghsa-cj62-77f8-5j8p/">Full story <b>→</b></a>
-            <a class="cta" href="https://github.com/livewire/livewire/security/advisories/GHSA-cj62-77f8-5j8p" target="_blank" rel="noopener">Read original <b>→</b></a>
-          </div>
-        </div>
-      </article>
-      <article class="item reveal">
-        <div class="item-meta">
-          <span class="date">30 Dec 2026</span>
-          <span class="cat">Vulnerability</span>
-        </div>
-        <div class="body">
-          <h3><a href="news/bunkerbuster-cve-2026-157642/">BunkerBuster IPv6 flaw bypasses Linux host firewalls</a></h3>
-          <p class="dek">CVE-2026-157642 lets an attacker on the internet reach IPv6 services blocked by a Linux host firewall by confusing fragment reassembly and the firewall&#x27;s port check. Fixes are in 6.6.166, 6.12.123, 6.18.69, 7.3.10 and 7.4.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Update to a fixed kernel or distribution backport; where IPv6 is not needed, disable it temporarily and check CVE-2026-157642 separately from CVE-2026-139281.</span></p>
-          <div class="item-foot">
-            <a class="src" href="https://ikotaslabs.com/en/news/2026-12-28" target="_blank" rel="noopener">Ikotas Labs</a>
-            <a class="cta" href="news/bunkerbuster-cve-2026-157642/">Full story <b>→</b></a>
-            <a class="cta" href="https://ikotaslabs.com/en/news/2026-12-28" target="_blank" rel="noopener">Read original <b>→</b></a>
-          </div>
-        </div>
-      </article>
-      <article class="item reveal">
-        <div class="item-meta">
-          <span class="date">30 Dec 2026</span>
-          <span class="cat">Breach</span>
-        </div>
-        <div class="body">
-          <h3><a href="news/google-gemini-4-code-theft/">Google says attacker copied Gemini 4 model code from test environment</a></h3>
-          <p class="dek">An attacker used an employee-credential flaw to enter a standalone cloud test environment and copy code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google says access is blocked and it found no signs of model tampering, insider involvement or customer-data access.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Review employee access to standalone test environments, require strong authentication and short-lived credentials, segment test systems from production data, and monitor for bulk code access.</span></p>
-          <div class="item-foot">
-            <a class="src" href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener">Google</a>
-            <a class="cta" href="news/google-gemini-4-code-theft/">Full story <b>→</b></a>
-            <a class="cta" href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener">Read original <b>→</b></a>
-          </div>
-        </div>
-      </article>
-      <article class="item reveal">
-        <div class="item-meta">
-          <span class="date">30 Dec 2026</span>
-          <span class="cat">Breach</span>
-        </div>
-        <div class="body">
-          <h3><a href="news/wyoming-state-emergency-cyberattacks/">Wyoming declares emergency after four cyber incidents</a></h3>
-          <p class="dek">Wyoming declared a state of emergency after four incidents since December 8, including AI-assisted attacks on web servers and applications on December 20 and 25. Officials confirmed some personal data of state employees and residents was taken.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Residents and employees should watch for phishing and unusual account activity; agencies should review authentication dependencies, segmentation and manual fallback processes.</span></p>
-          <div class="item-foot">
-            <a class="src" href="https://therecord.media/wyoming-state-government-cyberattacks" target="_blank" rel="noopener">The Record from Recorded Future News</a>
-            <a class="cta" href="news/wyoming-state-emergency-cyberattacks/">Full story <b>→</b></a>
-            <a class="cta" href="https://therecord.media/wyoming-state-government-cyberattacks" target="_blank" rel="noopener">Read original <b>→</b></a>
-          </div>
-        </div>
-      </article>
-      <article class="item reveal">
-        <div class="item-meta">
-          <span class="date">30 Dec 2026</span>
+          <span class="date">31 Dec 2026</span>
           <span class="cat">Privacy</span>
         </div>
         <div class="body">
-          <h3><a href="news/anthropic-umber-finch-fingerprinting/">Anthropic removes hidden device-fingerprinting test from Claude apps</a></h3>
-          <p class="dek">Anthropic removed a fraud-prevention test that collected device identifiers, hardware, security and network settings from fewer than 10% of personal Claude accounts. The company says chats and documents were not read and collected data is being deleted.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Update Claude Desktop and the mobile apps; review whether personal Claude accounts are used on managed devices and whether policy permits such endpoint telemetry.</span></p>
+          <h3><a href="news/usg-pqc-four-algorithm-groups/">US agencies name four crypto groups for urgent PQC migration</a></h3>
+          <p class="dek">Five US agencies named four groups of cryptography that need accelerated migration after AI-driven mathematical discoveries. DSA, deprecated Diffie-Hellman groups and pairing-based cryptography require immediate mitigation.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Inventory DSA, old Diffie-Hellman, pairing and small elliptic curves; prioritize DSA and deprecated DH now, and plan ML-KEM, ML-DSA or SLH-DSA replacements.</span></p>
           <div class="item-foot">
-            <a class="src" href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener">Anthropic Help Center</a>
-            <a class="cta" href="news/anthropic-umber-finch-fingerprinting/">Full story <b>→</b></a>
-            <a class="cta" href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener">Read original <b>→</b></a>
+            <a class="src" href="https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition" target="_blank" rel="noopener">National Institute of Standards and Technology</a>
+            <a class="cta" href="news/usg-pqc-four-algorithm-groups/">Full story <b>→</b></a>
+            <a class="cta" href="https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition" target="_blank" rel="noopener">Read original <b>→</b></a>
           </div>
         </div>
       </article>
       <article class="item reveal">
         <div class="item-meta">
-          <span class="date">30 Dec 2026</span>
-          <span class="cat">Privacy</span>
+          <span class="date">31 Dec 2026</span>
+          <span class="cat">Breach</span>
         </div>
         <div class="body">
-          <h3><a href="news/lantern-vpn-signing-key-breach/">Lantern VPN breach exposed Android signing key and user data</a></h3>
-          <p class="dek">Lantern&#x27;s public GitHub records confirm a December breach exposed its Android release key, Linux repository key and Spark module key. A forum summary says emails, account IDs, subscription status and usage dates were copied; no incident report has been published.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Direct-download Android users should use only official sources and treat old-key signatures as weak proof until migration; Linux users should update the repository key.</span></p>
+          <h3><a href="news/zoho-customer-data-breach/">Zoho says social engineering led to customer-record data theft</a></h3>
+          <p class="dek">Zoho says two employees were social-engineered and one work account was used to copy customer-record data, including subscription, invoice and contract details. Zoho app data, credentials, card numbers and bank accounts were not exposed.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Warn finance and account teams; verify any change of bank details or payment instructions through an independently found phone number and treat urgent payment requests as suspicious.</span></p>
           <div class="item-foot">
-            <a class="src" href="https://github.com/getlantern/lantern/pull/9435" target="_blank" rel="noopener">Lantern GitHub repository</a>
-            <a class="cta" href="news/lantern-vpn-signing-key-breach/">Full story <b>→</b></a>
-            <a class="cta" href="https://github.com/getlantern/lantern/pull/9435" target="_blank" rel="noopener">Read original <b>→</b></a>
+            <a class="src" href="https://www.zoho.com/blog/general/security-notice.html" target="_blank" rel="noopener">Zoho Blog</a>
+            <a class="cta" href="news/zoho-customer-data-breach/">Full story <b>→</b></a>
+            <a class="cta" href="https://www.zoho.com/blog/general/security-notice.html" target="_blank" rel="noopener">Read original <b>→</b></a>
+          </div>
+        </div>
+      </article>
+      <article class="item reveal">
+        <div class="item-meta">
+          <span class="date">31 Dec 2026</span>
+          <span class="cat">Vulnerability</span>
+        </div>
+        <div class="body">
+          <h3><a href="news/netscaler-cve-2026-19490-mass-exploitation/">NetScaler CVE-2026-19490 mass exploitation yielded 94 sessions</a></h3>
+          <p class="dek">SOCRadar says an operator scanned 9,337 Citrix NetScaler endpoints and obtained 94 valid sessions without a login through CVE-2026-19490. The flaw was patched in August 2026, but stolen sessions survive patching.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Upgrade to 14.1-73.64 or 13.1-64.43, terminate all active sessions, and review SAML logs for ctx= values and unexpected /cgi/samlauth activity.</span></p>
+          <div class="item-foot">
+            <a class="src" href="https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/" target="_blank" rel="noopener">SOCRadar</a>
+            <a class="cta" href="news/netscaler-cve-2026-19490-mass-exploitation/">Full story <b>→</b></a>
+            <a class="cta" href="https://socradar.io/blog/cve-2026-19490-netscaler-mass-exploitation/" target="_blank" rel="noopener">Read original <b>→</b></a>
+          </div>
+        </div>
+      </article>
+      <article class="item reveal">
+        <div class="item-meta">
+          <span class="date">31 Dec 2026</span>
+          <span class="cat">Vulnerability</span>
+        </div>
+        <div class="body">
+          <h3><a href="news/ubiquiti-unifi-os-bulletin-075/">Ubiquiti patches ten UniFi OS flaws, three critical</a></h3>
+          <p class="dek">Ubiquiti Security Advisory Bulletin 075 covers ten UniFi OS vulnerabilities, including a critical authentication bypass and two critical directory-account data exposure flaws. Fixes are available for most devices, Express 7 and UniFi OS Server.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Update to 6.1.13, Express 7 5.2.18 and UniFi OS Server 6.0.27; restrict management access and audit directory integrations.</span></p>
+          <div class="item-foot">
+            <a class="src" href="https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6" target="_blank" rel="noopener">Ubiquiti Community</a>
+            <a class="cta" href="news/ubiquiti-unifi-os-bulletin-075/">Full story <b>→</b></a>
+            <a class="cta" href="https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6" target="_blank" rel="noopener">Read original <b>→</b></a>
+          </div>
+        </div>
+      </article>
+      <article class="item reveal">
+        <div class="item-meta">
+          <span class="date">31 Dec 2026</span>
+          <span class="cat">Breach</span>
+        </div>
+        <div class="body">
+          <h3><a href="news/slovakia-government-cyberattack/">Slovakia confirms cyberattack on Government Office systems</a></h3>
+          <p class="dek">Slovakia&#x27;s Government Office confirmed a cyberattack late on December 29 and took some services offline as a precaution. Its website showed a maintenance notice while essential public services continued.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Test manual fallback processes, segment public websites from identity systems and treat unsolicited outage messages as possible phishing.</span></p>
+          <div class="item-foot">
+            <a class="src" href="https://therecord.media/slovakia-cyberattack-government-office" target="_blank" rel="noopener">The Record from Recorded Future News</a>
+            <a class="cta" href="news/slovakia-government-cyberattack/">Full story <b>→</b></a>
+            <a class="cta" href="https://therecord.media/slovakia-cyberattack-government-office" target="_blank" rel="noopener">Read original <b>→</b></a>
+          </div>
+        </div>
+      </article>
+      <article class="item reveal">
+        <div class="item-meta">
+          <span class="date">31 Dec 2026</span>
+          <span class="cat">Breach</span>
+        </div>
+        <div class="body">
+          <h3><a href="news/iphone-p7-stealer-logo-c2/">iPhone P7 stealer hides C2 servers in brand logos</a></h3>
+          <p class="dek">iVerify says the P7 iPhone stealer reads its command-and-control server list from hidden bits in brand-logo images stored on cloud buckets. Thousands of infected iPhones were observed across more than 90 countries.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Update to iOS 27.3.1 or 18.7.13, older devices to 16.7.16 or 15.8.8, and block the listed C2 hosts; search DNS logs back to June 19, 2026.</span></p>
+          <div class="item-foot">
+            <a class="src" href="https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos" target="_blank" rel="noopener">iVerify</a>
+            <a class="cta" href="news/iphone-p7-stealer-logo-c2/">Full story <b>→</b></a>
+            <a class="cta" href="https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos" target="_blank" rel="noopener">Read original <b>→</b></a>
+          </div>
+        </div>
+      </article>
+      <article class="item reveal">
+        <div class="item-meta">
+          <span class="date">31 Dec 2026</span>
+          <span class="cat">Breach</span>
+        </div>
+        <div class="body">
+          <h3><a href="news/macos-rpg-stealer/">Signed macOS RPG Stealer poses as Chrome update and adds RAT</a></h3>
+          <p class="dek">Jamf Threat Labs documented RPG Stealer, a Developer ID-signed macOS stealer and remote-access tool disguised as a Chrome updater. It steals browser, wallet and developer secrets and supports hidden browser sessions and a SOCKS5 proxy.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Search for LaunchAgent com.apple.systemservices.launcher, Chrome.Updater.app, System Services.app and 196.251.107[.]17; if found, disconnect the Mac and rotate all credentials.</span></p>
+          <div class="item-foot">
+            <a class="src" href="https://www.jamf.com/blog/rpg-stealer-signed-macos-stealer/" target="_blank" rel="noopener">Jamf Threat Labs</a>
+            <a class="cta" href="news/macos-rpg-stealer/">Full story <b>→</b></a>
+            <a class="cta" href="https://www.jamf.com/blog/rpg-stealer-signed-macos-stealer/" target="_blank" rel="noopener">Read original <b>→</b></a>
+          </div>
+        </div>
+      </article>
+      <article class="item reveal">
+        <div class="item-meta">
+          <span class="date">31 Dec 2026</span>
+          <span class="cat">Breach</span>
+        </div>
+        <div class="body">
+          <h3><a href="news/caravan-crawler-ai-agents-uzbekistan/">AI agents breached dozens of systems in Uzbekistan campaign</a></h3>
+          <p class="dek">Group-IB says CaravanCrawler used autonomous AI agents to scan Uzbekistan&#x27;s internet infrastructure and access 37 systems in about 16 hours. All exploited flaws were already public; access also came through default passwords, leaks and unauthenticated services.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Fix known flaws, remove unauthenticated internet-facing services, rotate leaked credentials, and review Exchange and remote-access logs for automated probing.</span></p>
+          <div class="item-foot">
+            <a class="src" href="https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan" target="_blank" rel="noopener">The Record from Recorded Future News</a>
+            <a class="cta" href="news/caravan-crawler-ai-agents-uzbekistan/">Full story <b>→</b></a>
+            <a class="cta" href="https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan" target="_blank" rel="noopener">Read original <b>→</b></a>
           </div>
         </div>
       </article>

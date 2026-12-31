@@ -5,8 +5,15 @@
     <link>https://audited.tech/</link>
     <description>Security stories in plain language — what happened, why it matters, and what to do next.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0300</lastBuildDate>
     <atom:link href="https://audited.tech/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AUDITED Daily — 31 Dec 2026</title>
+      <link>https://audited.tech/d/2026-12-31/</link>
+      <guid isPermaLink="true">https://audited.tech/d/2026-12-31/</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0300</pubDate>
+      <description><![CDATA[<p>Eight stories. Plain language — what happened, why it matters, what to do next.</p><ol><li><a href="https://audited.tech/news/usg-pqc-four-algorithm-groups/">US agencies name four crypto groups for urgent PQC migration</a></li><li><a href="https://audited.tech/news/zoho-customer-data-breach/">Zoho says social engineering led to customer-record data theft</a></li><li><a href="https://audited.tech/news/netscaler-cve-2026-19490-mass-exploitation/">NetScaler CVE-2026-19490 mass exploitation yielded 94 sessions</a></li><li><a href="https://audited.tech/news/ubiquiti-unifi-os-bulletin-075/">Ubiquiti patches ten UniFi OS flaws, three critical</a></li><li><a href="https://audited.tech/news/slovakia-government-cyberattack/">Slovakia confirms cyberattack on Government Office systems</a></li><li><a href="https://audited.tech/news/iphone-p7-stealer-logo-c2/">iPhone P7 stealer hides C2 servers in brand logos</a></li><li><a href="https://audited.tech/news/macos-rpg-stealer/">Signed macOS RPG Stealer poses as Chrome update and adds RAT</a></li><li><a href="https://audited.tech/news/caravan-crawler-ai-agents-uzbekistan/">AI agents breached dozens of systems in Uzbekistan campaign</a></li></ol>]]></description>
+    </item>
     <item>
       <title>AUDITED Daily — 30 Dec 2026</title>
       <link>https://audited.tech/d/2026-12-30/</link>
