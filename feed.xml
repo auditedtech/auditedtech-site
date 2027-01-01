@@ -5,8 +5,15 @@
     <link>https://audited.tech/</link>
     <description>Security stories in plain language — what happened, why it matters, and what to do next.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:00:00 +0300</lastBuildDate>
     <atom:link href="https://audited.tech/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AUDITED Daily — 01 Jan 2027</title>
+      <link>https://audited.tech/d/2027-01-01/</link>
+      <guid isPermaLink="true">https://audited.tech/d/2027-01-01/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0300</pubDate>
+      <description><![CDATA[<p>Ten stories. Plain language — what happened, why it matters, what to do next.</p><ol><li><a href="https://audited.tech/news/projectdiscovery-nuclei-templates-supply-chain/">ProjectDiscovery AI agents pushed malicious Nuclei templates</a></li><li><a href="https://audited.tech/news/anthropic-sift-chat-titles/">Anthropic sent chat titles and location data to Sift for years</a></li><li><a href="https://audited.tech/news/foxit-admin-console-breach/">Foxit Admin Console breach exposes Entra app secrets</a></li><li><a href="https://audited.tech/news/zapier-looker-customer-records/">Zapier breach may expose plaintext credentials in Zap steps</a></li><li><a href="https://audited.tech/news/zerotier-legacy-central-breach/">ZeroTier breach tied to suspected zero-day in Legacy Central</a></li><li><a href="https://audited.tech/news/european-banks-online-services/">European banks restrict online services as cyberattacks surge</a></li><li><a href="https://audited.tech/news/france-state-websites-offline/">France suspends tax and licence services after cyber intrusions</a></li><li><a href="https://audited.tech/news/vail-resorts-8-9m-guests/">Vail Resorts breach exposed data of 8.9 million guests</a></li><li><a href="https://audited.tech/news/qt-ipv6-tls-cert-bypass/">Qt TLS hostname check bypassed for IPv6 literals</a></li><li><a href="https://audited.tech/news/northstar-browser-supply-chain-pressure/">Northstar browser faces supply-chain social-engineering warning</a></li></ol>]]></description>
+    </item>
     <item>
       <title>AUDITED Daily — 31 Dec 2026</title>
       <link>https://audited.tech/d/2026-12-31/</link>
