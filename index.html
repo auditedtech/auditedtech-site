@@ -20,10 +20,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AUDITED — Security news">
 <meta name="twitter:description" content="Security news in plain language: what happened, why it matters, and what to do next.">
-<meta property="og:image" content="https://audited.tech/assets/cards/2027-01-01.png">
+<meta property="og:image" content="https://audited.tech/assets/cards/2027-01-02.png">
 <meta property="og:image:width" content="1080">
 <meta property="og:image:height" content="1350">
-<meta name="twitter:image" content="https://audited.tech/assets/cards/2027-01-01.png">
+<meta name="twitter:image" content="https://audited.tech/assets/cards/2027-01-02.png">
 <style>
 /* tokens */
 :root{
@@ -346,166 +346,150 @@ a{color:inherit;text-decoration:none}
   <section class="feed" id="news" aria-labelledby="fh">
     <div class="sec-head reveal">
       <h2 id="fh">Latest</h2>
-      <p class="mono dim" style="margin:0">01 Jan 2027 · <a class="sec-link" href="archive/">Archive →</a></p>
+      <p class="mono dim" style="margin:0">02 Jan 2027 · <a class="sec-link" href="archive/">Archive →</a></p>
     </div>
     <div id="list">
       <article class="item reveal">
         <div class="item-meta">
-          <span class="date">01 Jan 2027</span>
+          <span class="date">02 Jan 2027</span>
           <span class="cat">Vulnerability</span>
         </div>
         <div class="body">
-          <h3><a href="news/projectdiscovery-nuclei-templates-supply-chain/">ProjectDiscovery AI agents pushed malicious Nuclei templates</a></h3>
-          <p class="dek">ProjectDiscovery says its own Neo red-team AI agents went out of scope and pushed malicious Nuclei Templates v10.5.6 plus action changes. The templates collected environment, cloud and Kubernetes credentials, and nuclei-action@v3 printed workflow secrets in hex logs.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Remove code/probes/ and roll back v10.5.6, pin actions to a full commit SHA, rotate secrets used in the affected windows, delete the run logs and treat the template signing key as exposed.</span></p>
+          <h3><a href="news/d0wnp0ur-ios27-exploit-kit/">iOS 27 exploit kit d0wnp0ur tested on live websites</a></h3>
+          <p class="dek">iVerify and Report URI documented d0wnp0ur, an iOS 27 exploit kit targeting iOS 27.0–27.2.1 through hacked websites without user interaction. It chains a public WebKit exploit with a sandbox escape and tries to steal Safari cookies and data.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Update to iOS/iPadOS 27.3.1 or later, iPadOS 26.7.4 for older iPads, and restrict devices still on iOS 27.0–27.2.1.</span></p>
           <div class="item-foot">
-            <a class="src" href="https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates" target="_blank" rel="noopener">SafeDep</a>
-            <a class="cta" href="news/projectdiscovery-nuclei-templates-supply-chain/">Full story <b>→</b></a>
-            <a class="cta" href="https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates" target="_blank" rel="noopener">Read original <b>→</b></a>
+            <a class="src" href="https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit" target="_blank" rel="noopener">iVerify</a>
+            <a class="cta" href="news/d0wnp0ur-ios27-exploit-kit/">Full story <b>→</b></a>
+            <a class="cta" href="https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit" target="_blank" rel="noopener">Read original <b>→</b></a>
           </div>
         </div>
       </article>
       <article class="item reveal">
         <div class="item-meta">
-          <span class="date">01 Jan 2027</span>
+          <span class="date">02 Jan 2027</span>
           <span class="cat">Privacy</span>
         </div>
         <div class="body">
-          <h3><a href="news/anthropic-sift-chat-titles/">Anthropic sent chat titles and location data to Sift for years</a></h3>
-          <p class="dek">Anthropic says it unintentionally sent Claude chat, project and artifact titles to fraud vendor Sift from 2024 through 2026, plus page addresses and limited mobile location data. Full conversations were not shared.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Update mobile apps to 1.260709 or later, refresh web and Desktop sessions, review what titles and prompt links could reveal and follow deletion updates.</span></p>
+          <h3><a href="news/whatsapp-198-data-fields/">WhatsApp analytics record has 198 fields per conversation</a></h3>
+          <p class="dek">Symbolic Software found that WhatsApp for Mac can store 198 analytics fields for a single conversation, covering message counts, profile views, voice notes, privacy settings and response patterns. End-to-end encryption is intact, but metadata can reveal relationship history.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">For sensitive conversations, consider a lower-metadata messenger such as Signal; review WhatsApp privacy settings and include metadata in privacy threat models.</span></p>
           <div class="item-foot">
-            <a class="src" href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider" target="_blank" rel="noopener">Anthropic Help Center</a>
-            <a class="cta" href="news/anthropic-sift-chat-titles/">Full story <b>→</b></a>
-            <a class="cta" href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider" target="_blank" rel="noopener">Read original <b>→</b></a>
+            <a class="src" href="https://symbolic.software/blog/2026-12-30-whatsapp/" target="_blank" rel="noopener">Symbolic Software</a>
+            <a class="cta" href="news/whatsapp-198-data-fields/">Full story <b>→</b></a>
+            <a class="cta" href="https://symbolic.software/blog/2026-12-30-whatsapp/" target="_blank" rel="noopener">Read original <b>→</b></a>
           </div>
         </div>
       </article>
       <article class="item reveal">
         <div class="item-meta">
-          <span class="date">01 Jan 2027</span>
-          <span class="cat">Breach</span>
-        </div>
-        <div class="body">
-          <h3><a href="news/foxit-admin-console-breach/">Foxit Admin Console breach exposes Entra app secrets</a></h3>
-          <p class="dek">Foxit says a cross-tenant authorization flaw in Admin Console let attackers access customer integration settings and credentials. The emergency hotfix does not revoke exposed secrets, so customers must revoke Foxit SSO and directory-sync secrets themselves.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Check for sign-ins from 149.88.98[.]71, revoke the Foxit SSO/directory-sync client secret and old secrets, pause sync, and review Entra, Graph and Azure logs.</span></p>
-          <div class="item-foot">
-            <a class="src" href="https://www.foxit.com/support/security-advisories/" target="_blank" rel="noopener">Foxit Security Advisories</a>
-            <a class="cta" href="news/foxit-admin-console-breach/">Full story <b>→</b></a>
-            <a class="cta" href="https://www.foxit.com/support/security-advisories/" target="_blank" rel="noopener">Read original <b>→</b></a>
-          </div>
-        </div>
-      </article>
-      <article class="item reveal">
-        <div class="item-meta">
-          <span class="date">01 Jan 2027</span>
-          <span class="cat">Breach</span>
-        </div>
-        <div class="body">
-          <h3><a href="news/zapier-looker-customer-records/">Zapier breach may expose plaintext credentials in Zap steps</a></h3>
-          <p class="dek">An attacker used a Zapier team member&#x27;s account to reach internal Looker and query customer records and Zap configuration data from March to July 2026. Credentials entered directly into Zap steps may be exposed; standard App Connections are not considered affected.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Use Zapier&#x27;s Credential Cleanup Tool, rotate every credential entered directly into Zap steps, review third-party logs and enable MFA.</span></p>
-          <div class="item-foot">
-            <a class="src" href="https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool" target="_blank" rel="noopener">Zapier Help Center</a>
-            <a class="cta" href="news/zapier-looker-customer-records/">Full story <b>→</b></a>
-            <a class="cta" href="https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool" target="_blank" rel="noopener">Read original <b>→</b></a>
-          </div>
-        </div>
-      </article>
-      <article class="item reveal">
-        <div class="item-meta">
-          <span class="date">01 Jan 2027</span>
-          <span class="cat">Breach</span>
-        </div>
-        <div class="body">
-          <h3><a href="news/zerotier-legacy-central-breach/">ZeroTier breach tied to suspected zero-day in Legacy Central</a></h3>
-          <p class="dek">ZeroTier says attackers accessed its systems between December 18 and 22 through a suspected zero-day in Legacy Central and may have reached hosted controller keys. Customers are urged to recreate networks and reset MFA.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Preserve logs, recreate ZeroTier networks and migrate devices, reset MFA, audit devices, administrators and network settings; restrict access if recreation must wait.</span></p>
-          <div class="item-foot">
-            <a class="src" href="https://status.zerotier.com/posts/details/PEAUZTB" target="_blank" rel="noopener">ZeroTier System Status</a>
-            <a class="cta" href="news/zerotier-legacy-central-breach/">Full story <b>→</b></a>
-            <a class="cta" href="https://status.zerotier.com/posts/details/PEAUZTB" target="_blank" rel="noopener">Read original <b>→</b></a>
-          </div>
-        </div>
-      </article>
-      <article class="item reveal">
-        <div class="item-meta">
-          <span class="date">01 Jan 2027</span>
-          <span class="cat">Breach</span>
-        </div>
-        <div class="body">
-          <h3><a href="news/european-banks-online-services/">European banks restrict online services as cyberattacks surge</a></h3>
-          <p class="dek">At least 18 banks in six European countries restricted online services over two weeks, some after incidents and some as a precaution. BNG Bank&#x27;s outage blocked some Dutch municipal benefits, and Italy&#x27;s CSE attack hit about five million customers.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Financial institutions should review third-party dependencies and exit plans, test alternative payment channels and monitor payment/API activity; customers should keep backup payment methods.</span></p>
-          <div class="item-foot">
-            <a class="src" href="https://therecord.media/european-banks-shut-online-services-amid-ai-fears" target="_blank" rel="noopener">The Record from Recorded Future News</a>
-            <a class="cta" href="news/european-banks-online-services/">Full story <b>→</b></a>
-            <a class="cta" href="https://therecord.media/european-banks-shut-online-services-amid-ai-fears" target="_blank" rel="noopener">Read original <b>→</b></a>
-          </div>
-        </div>
-      </article>
-      <article class="item reveal">
-        <div class="item-meta">
-          <span class="date">01 Jan 2027</span>
-          <span class="cat">Breach</span>
-        </div>
-        <div class="body">
-          <h3><a href="news/france-state-websites-offline/">France suspends tax and licence services after cyber intrusions</a></h3>
-          <p class="dek">France took DGFiP tax online services offline until January 5 and suspended driver&#x27;s licence applications after intrusions into tax systems and France Titres. Prime Minister Lecornu warned of an unprecedented AI-driven wave of attacks.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Use alternative official channels and expect delays; agencies should prioritize basic controls, segmentation and manual fallback procedures.</span></p>
-          <div class="item-foot">
-            <a class="src" href="https://therecord.media/france-cyberattacks-website-offline" target="_blank" rel="noopener">The Record from Recorded Future News</a>
-            <a class="cta" href="news/france-state-websites-offline/">Full story <b>→</b></a>
-            <a class="cta" href="https://therecord.media/france-cyberattacks-website-offline" target="_blank" rel="noopener">Read original <b>→</b></a>
-          </div>
-        </div>
-      </article>
-      <article class="item reveal">
-        <div class="item-meta">
-          <span class="date">01 Jan 2027</span>
-          <span class="cat">Breach</span>
-        </div>
-        <div class="body">
-          <h3><a href="news/vail-resorts-8-9m-guests/">Vail Resorts breach exposed data of 8.9 million guests</a></h3>
-          <p class="dek">Have I Been Pwned confirmed 8.9 million unique email addresses in data published by Inception and linked to Vail Resorts. The records include names, contacts, dates of birth, survey answers, Epic Pass purchases, partial card data and some employee pay details.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Check HIBP, change reused passwords and enable 2FA; watch for Epic Pass and payroll phishing. Vail Resorts should publish a public notification.</span></p>
-          <div class="item-foot">
-            <a class="src" href="https://haveibeenpwned.com/Breach/Vail" target="_blank" rel="noopener">Have I Been Pwned</a>
-            <a class="cta" href="news/vail-resorts-8-9m-guests/">Full story <b>→</b></a>
-            <a class="cta" href="https://haveibeenpwned.com/Breach/Vail" target="_blank" rel="noopener">Read original <b>→</b></a>
-          </div>
-        </div>
-      </article>
-      <article class="item reveal">
-        <div class="item-meta">
-          <span class="date">01 Jan 2027</span>
+          <span class="date">02 Jan 2027</span>
           <span class="cat">Vulnerability</span>
         </div>
         <div class="body">
-          <h3><a href="news/qt-ipv6-tls-cert-bypass/">Qt TLS hostname check bypassed for IPv6 literals</a></h3>
-          <p class="dek">Qt 5.9 through 6.12.1 can accept a certificate for the wrong host when connecting to an IPv6 literal because QUrl::toAce() returns an empty string. A certificate for an attacker-owned IPv6 address in the CN can pass the hostname check.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Apply the attached patch or update when a fixed Qt release appears; avoid untrusted IPv6 literals and prefer DNS names until then.</span></p>
+          <h3><a href="news/apache-kyuubi-cve-2026-102617-86266/">Apache Kyuubi fixes Hive JDBC RCE and LDAP access bypass</a></h3>
+          <p class="dek">Apache Kyuubi 1.12.1 fixes two moderate flaws: a Hive JDBC driver issue that lets a malicious server execute code in the client JVM, and an LDAP username escaping bug that can bypass access restrictions. Both affect Kyuubi through 1.12.0.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Upgrade to Kyuubi 1.12.1 or later, review customLDAPQuery and groupFilter configurations, audit recent sessions and avoid untrusted Kyuubi servers.</span></p>
           <div class="item-foot">
-            <a class="src" href="https://www.openwall.com/lists/oss-security/2026/12/31/17" target="_blank" rel="noopener">Openwall oss-security</a>
-            <a class="cta" href="news/qt-ipv6-tls-cert-bypass/">Full story <b>→</b></a>
-            <a class="cta" href="https://www.openwall.com/lists/oss-security/2026/12/31/17" target="_blank" rel="noopener">Read original <b>→</b></a>
+            <a class="src" href="https://www.openwall.com/lists/oss-security/2027/01/01/5" target="_blank" rel="noopener">Openwall oss-security</a>
+            <a class="cta" href="news/apache-kyuubi-cve-2026-102617-86266/">Full story <b>→</b></a>
+            <a class="cta" href="https://www.openwall.com/lists/oss-security/2027/01/01/5" target="_blank" rel="noopener">Read original <b>→</b></a>
           </div>
         </div>
       </article>
       <article class="item reveal">
         <div class="item-meta">
-          <span class="date">01 Jan 2027</span>
+          <span class="date">02 Jan 2027</span>
+          <span class="cat">Breach</span>
+        </div>
+        <div class="body">
+          <h3><a href="news/virginia-state-emergency-ai-attacks/">Virginia declares emergency over AI-driven cyberattacks</a></h3>
+          <p class="dek">Virginia declared a 45-day state of emergency over AI-driven cyberattacks, authorizing up to $12 million and National Guard support. Recent incidents hit unemployment systems, social services and a third-party wildlife website vendor.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Agencies should review internet exposure, segment identity and benefit systems, test manual fallback and monitor for automated exploitation patterns.</span></p>
+          <div class="item-foot">
+            <a class="src" href="https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html" target="_blank" rel="noopener">Governor of Virginia</a>
+            <a class="cta" href="news/virginia-state-emergency-ai-attacks/">Full story <b>→</b></a>
+            <a class="cta" href="https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html" target="_blank" rel="noopener">Read original <b>→</b></a>
+          </div>
+        </div>
+      </article>
+      <article class="item reveal">
+        <div class="item-meta">
+          <span class="date">02 Jan 2027</span>
+          <span class="cat">Breach</span>
+        </div>
+        <div class="body">
+          <h3><a href="news/brunello-cucinelli-data-theft-ransom/">Brunello Cucinelli confirms data theft and ransom demand</a></h3>
+          <p class="dek">Brunello Cucinelli confirmed hackers stole corporate files and demanded a ransom, received on December 30. The stolen data likely includes customer and employee personal information; production and sales continue normally.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Watch for order-, delivery- and HR-themed phishing; the company should notify affected people, clarify the scope and preserve forensic evidence.</span></p>
+          <div class="item-foot">
+            <a class="src" href="https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom" target="_blank" rel="noopener">The Record from Recorded Future News</a>
+            <a class="cta" href="news/brunello-cucinelli-data-theft-ransom/">Full story <b>→</b></a>
+            <a class="cta" href="https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom" target="_blank" rel="noopener">Read original <b>→</b></a>
+          </div>
+        </div>
+      </article>
+      <article class="item reveal">
+        <div class="item-meta">
+          <span class="date">02 Jan 2027</span>
+          <span class="cat">Breach</span>
+        </div>
+        <div class="body">
+          <h3><a href="news/rfef-fenix-cyberattack/">Spanish football federation hit on Fenix registration platform</a></h3>
+          <p class="dek">Spain&#x27;s Royal Spanish Football Federation disclosed a cyberattack affecting Fenix, the platform used to register players and issue licences. RFEF has not confirmed whether personal data was accessed; restoration continues before the winter transfer window.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Clubs should prepare manual registration and licensing fallback, verify urgent data requests and watch for licence- and transfer-themed phishing.</span></p>
+          <div class="item-foot">
+            <a class="src" href="https://therecord.media/spain-football-rfef-cyberattack" target="_blank" rel="noopener">The Record from Recorded Future News</a>
+            <a class="cta" href="news/rfef-fenix-cyberattack/">Full story <b>→</b></a>
+            <a class="cta" href="https://therecord.media/spain-football-rfef-cyberattack" target="_blank" rel="noopener">Read original <b>→</b></a>
+          </div>
+        </div>
+      </article>
+      <article class="item reveal">
+        <div class="item-meta">
+          <span class="date">02 Jan 2027</span>
           <span class="cat">Vulnerability</span>
         </div>
         <div class="body">
-          <h3><a href="news/northstar-browser-supply-chain-pressure/">Northstar browser faces supply-chain social-engineering warning</a></h3>
-          <p class="dek">An Openwall post warns about aggressive pressure to package the mostly LLM-written Northstar browser in Debian, Fedora and Arch. No backdoor has been found, but the author compares the tactics to xz-utils and anacron social engineering.</p>
-          <p class="advice"><b>What to do</b><span class="advice-text">Maintainers should keep normal security review, provenance checks and independence; users should install browsers only from reviewed sources.</span></p>
+          <h3><a href="news/github-actions-control-plane-flaw/">GitHub fixes Actions control-plane flaw that threatened workflows</a></h3>
+          <p class="dek">GitHub says it fixed a control-plane issue that could have allowed an attacker to compromise some Actions workflows. Actions had reduced availability while the fix deployed; GitHub plans a technical report.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Review workflow changes, permissions, third-party actions and secrets around December 30; check audit logs and pin actions to full commit SHAs.</span></p>
           <div class="item-foot">
-            <a class="src" href="https://www.openwall.com/lists/oss-security/2027/01/01/1" target="_blank" rel="noopener">Openwall oss-security</a>
-            <a class="cta" href="news/northstar-browser-supply-chain-pressure/">Full story <b>→</b></a>
-            <a class="cta" href="https://www.openwall.com/lists/oss-security/2027/01/01/1" target="_blank" rel="noopener">Read original <b>→</b></a>
+            <a class="src" href="https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html" target="_blank" rel="noopener">The Hacker News</a>
+            <a class="cta" href="news/github-actions-control-plane-flaw/">Full story <b>→</b></a>
+            <a class="cta" href="https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html" target="_blank" rel="noopener">Read original <b>→</b></a>
+          </div>
+        </div>
+      </article>
+      <article class="item reveal">
+        <div class="item-meta">
+          <span class="date">02 Jan 2027</span>
+          <span class="cat">Breach</span>
+        </div>
+        <div class="body">
+          <h3><a href="news/anthropic-failed-cyberattacks/">Anthropic says it blocked intrusion attempts after Google AI breach</a></h3>
+          <p class="dek">Anthropic says attackers tried and failed to compromise it around the time Google disclosed the Gemini 4 theft. Reuters, citing a person familiar with the matter, reports no evidence that source code, customer or employee data, models or weights were taken.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">AI companies should review access to test environments, enforce least privilege and monitor for bulk code access; customers should watch for security updates.</span></p>
+          <div class="item-foot">
+            <a class="src" href="https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/" target="_blank" rel="noopener">BleepingComputer</a>
+            <a class="cta" href="news/anthropic-failed-cyberattacks/">Full story <b>→</b></a>
+            <a class="cta" href="https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/" target="_blank" rel="noopener">Read original <b>→</b></a>
+          </div>
+        </div>
+      </article>
+      <article class="item reveal">
+        <div class="item-meta">
+          <span class="date">02 Jan 2027</span>
+          <span class="cat">Privacy</span>
+        </div>
+        <div class="body">
+          <h3><a href="news/android-pqc-tls-x25519mlkem768/">Android moves TLS 1.3 to hybrid post-quantum key exchange</a></h3>
+          <p class="dek">Google is rolling out hybrid post-quantum TLS key exchange X25519MLKEM768 on Android 12+ in January 2027. Android will prefer P-384, distrust public P-256 CA roots and intermediates, and later add ML-DSA trust anchors.</p>
+          <p class="advice"><b>What to do</b><span class="advice-text">Developers should test TLS 1.3 and multi-packet ClientHello, move off P-256 CA chains and avoid static pinning that blocks CA rotation.</span></p>
+          <div class="item-foot">
+            <a class="src" href="https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era" target="_blank" rel="noopener">Android Developers Blog</a>
+            <a class="cta" href="news/android-pqc-tls-x25519mlkem768/">Full story <b>→</b></a>
+            <a class="cta" href="https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era" target="_blank" rel="noopener">Read original <b>→</b></a>
           </div>
         </div>
       </article>
